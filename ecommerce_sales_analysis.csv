@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,Category,Segment,Region,Sales,Profit
+1001,2025-04-13,Home Decor,Corporate,North,1130.5,74.64
+1002,2025-12-15,Beauty,Consumer,West,918.4,119.53
+1003,2025-09-28,Electronics,Consumer,South,724.62,198.78
+1004,2025-04-17,Electronics,Corporate,South,1002.7,180.87
+1005,2025-03-13,Electronics,Consumer,West,142.21,-34.18
+1006,2025-07-08,Electronics,Consumer,West,598.36,59.94
+1007,2025-01-21,Electronics,Small Business,South,774.61,289.92
+1008,2025-04-13,Home Decor,Small Business,West,1002.95,231.72
+1009,2025-05-02,Apparel,Corporate,East,950.99,184.51
+1010,2025-08-03,Electronics,Corporate,West,368.63,-8.42
+1011,2025-11-27,Home Decor,Consumer,West,1132.01,421.0
+1012,2025-03-29,Electronics,Small Business,West,193.0,49.93
+1013,2025-04-10,Home Decor,Corporate,South,1056.4,138.76
+1014,2025-12-26,Home Decor,Corporate,East,1166.58,83.62
+1015,2025-06-01,Apparel,Corporate,North,253.73,-31.75
+1016,2025-05-11,Electronics,Corporate,North,880.38,79.15
+1017,2025-05-30,Home Decor,Corporate,East,96.33,-8.35
+1018,2025-11-05,Electronics,Corporate,East,516.24,171.49
+1019,2025-09-15,Beauty,Consumer,East,643.73,96.66
+1020,2025-12-10,Apparel,Small Business,South,717.74,235.34
+1021,2025-10-21,Apparel,Small Business,North,1126.33,205.49
+1022,2025-07-11,Electronics,Corporate,East,823.09,221.17
+1023,2025-10-04,Beauty,Small Business,South,603.47,149.61
+1024,2025-06-10,Electronics,Small Business,North,981.13,105.39
+1025,2025-11-10,Electronics,Small Business,West,1143.11,191.98
+1026,2025-01-22,Home Decor,Corporate,South,75.38,9.85
+1027,2025-09-10,Electronics,Corporate,North,1179.9,51.28
+1028,2025-08-24,Beauty,Small Business,South,149.05,16.86
+1029,2025-12-11,Apparel,Small Business,North,986.54,205.31
+1030,2025-02-18,Electronics,Corporate,North,372.38,137.7
+1031,2025-02-28,Apparel,Consumer,West,202.01,0.57
+1032,2025-06-19,Beauty,Small Business,South,555.83,139.44
+1033,2025-07-07,Beauty,Consumer,East,790.55,133.15
+1034,2025-09-28,Apparel,Small Business,West,488.09,142.84
+1035,2025-07-09,Beauty,Consumer,West,112.75,17.43
+1036,2025-06-24,Beauty,Consumer,North,739.38,263.92
+1037,2025-02-20,Apparel,Consumer,East,1087.76,197.42
+1038,2025-12-30,Electronics,Corporate,South,490.7,95.61
+1039,2025-02-24,Home Decor,Consumer,East,298.78,54.14
+1040,2025-09-01,Beauty,Consumer,East,558.96,62.4
+1041,2025-11-16,Electronics,Consumer,East,105.62,-9.2
+1042,2025-05-11,Beauty,Small Business,East,993.56,47.52
+1043,2025-11-03,Electronics,Consumer,East,1000.29,31.39
+1044,2025-05-15,Electronics,Small Business,North,726.2,232.71
+1045,2025-01-21,Home Decor,Consumer,North,456.07,47.16
+1046,2025-11-25,Electronics,Consumer,West,969.75,97.53
+1047,2025-06-16,Beauty,Corporate,North,687.89,188.06
+1048,2025-10-01,Beauty,Small Business,West,999.82,126.64
+1049,2025-03-30,Beauty,Consumer,West,776.18,129.25
+1050,2025-11-12,Apparel,Small Business,South,952.07,85.29
+1051,2025-01-14,Electronics,Small Business,East,738.35,282.83
+1052,2025-08-30,Home Decor,Corporate,North,526.26,158.35
+1053,2025-09-22,Apparel,Corporate,South,1151.64,378.53
+1054,2025-12-12,Home Decor,Corporate,North,672.28,120.91
+1055,2025-02-22,Electronics,Corporate,West,745.85,198.28
+1056,2025-12-06,Home Decor,Corporate,North,303.56,-18.78
+1057,2025-04-02,Home Decor,Corporate,East,769.5,-6.49
+1058,2025-09-21,Beauty,Corporate,West,707.35,30.46
+1059,2025-02-04,Beauty,Corporate,West,262.56,23.27
+1060,2025-07-25,Home Decor,Consumer,South,118.53,-10.41
+1061,2025-03-22,Apparel,Small Business,East,745.01,149.63
+1062,2025-02-19,Apparel,Corporate,West,928.25,21.81
+1063,2025-12-26,Electronics,Corporate,East,651.91,86.56
+1064,2025-01-02,Beauty,Small Business,North,310.79,69.64
+1065,2025-02-23,Beauty,Consumer,East,816.5,148.68
+1066,2025-04-16,Home Decor,Small Business,West,142.12,18.87
+1067,2025-09-17,Home Decor,Small Business,South,558.11,44.47
+1068,2025-11-06,Electronics,Corporate,West,237.87,70.14
+1069,2025-07-10,Home Decor,Small Business,East,262.13,22.05
+1070,2025-08-06,Electronics,Small Business,East,282.64,1.27
+1071,2025-02-13,Beauty,Corporate,West,494.71,34.06
+1072,2025-06-11,Electronics,Corporate,East,108.82,24.39
+1073,2025-07-21,Home Decor,Corporate,North,507.46,142.57
+1074,2025-09-27,Beauty,Corporate,West,638.46,118.75
+1075,2025-12-17,Apparel,Small Business,South,605.79,81.12
+1076,2025-10-31,Electronics,Small Business,West,490.2,146.9
+1077,2025-09-28,Electronics,Consumer,North,1015.02,268.37
+1078,2025-08-03,Electronics,Consumer,North,217.13,15.47
+1079,2025-09-09,Apparel,Small Business,North,631.55,134.96
+1080,2025-07-09,Electronics,Consumer,North,121.35,-6.81
+1081,2025-10-23,Home Decor,Small Business,North,131.83,26.77
+1082,2025-08-01,Beauty,Consumer,South,709.95,75.28
+1083,2025-07-27,Electronics,Corporate,East,700.92,251.24
+1084,2025-08-25,Beauty,Consumer,North,1059.74,196.72
+1085,2025-12-04,Beauty,Corporate,North,691.55,135.91
+1086,2025-02-22,Electronics,Corporate,West,1153.76,281.45
+1087,2025-10-07,Beauty,Corporate,South,106.0,-9.48
+1088,2025-08-05,Home Decor,Corporate,South,162.71,39.43
+1089,2025-09-09,Beauty,Consumer,East,100.68,-0.26
+1090,2025-07-07,Apparel,Small Business,South,263.07,46.83
+1091,2025-02-10,Apparel,Corporate,West,672.46,170.37
+1092,2025-06-06,Home Decor,Consumer,West,792.41,135.66
+1093,2025-01-15,Beauty,Corporate,East,102.42,-14.81
+1094,2025-10-28,Apparel,Consumer,West,1137.87,227.75
+1095,2025-03-06,Home Decor,Consumer,North,1018.49,135.47
+1096,2025-12-11,Beauty,Consumer,North,391.1,136.66
+1097,2025-11-23,Electronics,Small Business,West,138.77,-21.52
+1098,2025-01-09,Electronics,Consumer,East,245.37,59.75
+1099,2025-12-10,Electronics,Consumer,South,195.99,33.87
+1100,2025-05-09,Home Decor,Small Business,East,191.78,48.7
+1101,2025-05-16,Electronics,Small Business,South,646.35,120.61
+1102,2025-03-04,Beauty,Consumer,West,332.72,3.08
+1103,2025-05-19,Electronics,Small Business,West,461.86,63.62
+1104,2025-03-22,Apparel,Corporate,North,1187.93,82.44
+1105,2025-06-12,Electronics,Corporate,South,836.96,213.49
+1106,2025-10-16,Beauty,Small Business,East,1141.33,202.1
+1107,2025-09-18,Beauty,Small Business,West,213.94,20.42
+1108,2025-08-19,Home Decor,Consumer,East,489.46,53.46
+1109,2025-02-10,Beauty,Small Business,North,687.94,44.17
+1110,2025-01-28,Electronics,Consumer,South,138.27,5.37
+1111,2025-05-15,Beauty,Corporate,South,54.82,-1.82
+1112,2025-07-20,Electronics,Small Business,West,821.0,232.48
+1113,2025-11-24,Beauty,Consumer,South,788.09,113.7
+1114,2025-09-25,Electronics,Consumer,West,522.41,96.44
+1115,2025-02-02,Apparel,Corporate,North,613.09,21.55
+1116,2025-02-17,Apparel,Small Business,South,527.76,193.02
+1117,2025-03-03,Electronics,Corporate,West,77.61,12.89
+1118,2025-08-04,Electronics,Consumer,East,435.68,61.01
+1119,2025-10-20,Electronics,Consumer,West,253.64,28.98
+1120,2025-04-09,Home Decor,Small Business,South,163.19,4.6
+1121,2025-06-21,Apparel,Consumer,North,1150.23,411.83
+1122,2025-12-26,Electronics,Small Business,South,739.26,62.67
+1123,2025-08-02,Home Decor,Corporate,South,887.95,225.01
+1124,2025-02-04,Electronics,Small Business,West,412.67,32.63
+1125,2025-08-15,Beauty,Small Business,East,502.12,132.83
+1126,2025-04-11,Electronics,Consumer,South,322.46,98.76
+1127,2025-05-11,Electronics,Consumer,East,161.51,30.66
+1128,2025-09-14,Electronics,Small Business,West,255.89,34.64
+1129,2025-01-05,Home Decor,Consumer,East,967.14,317.17
+1130,2025-08-06,Beauty,Consumer,West,829.18,49.97
+1131,2025-09-12,Home Decor,Consumer,North,678.97,89.58
+1132,2025-12-25,Electronics,Small Business,East,596.35,71.97
+1133,2025-10-10,Apparel,Consumer,East,1110.8,429.14
+1134,2025-07-26,Apparel,Small Business,North,133.65,23.74
+1135,2025-01-15,Electronics,Consumer,East,372.69,69.36
+1136,2025-12-12,Apparel,Corporate,North,452.43,120.51
+1137,2025-02-11,Beauty,Consumer,South,949.79,106.61
+1138,2025-06-28,Electronics,Consumer,West,1191.39,145.25
+1139,2025-03-04,Apparel,Small Business,North,326.77,42.14
+1140,2025-12-18,Apparel,Small Business,East,1055.45,172.68
+1141,2025-08-19,Home Decor,Consumer,North,1005.22,128.95
+1142,2025-08-29,Electronics,Corporate,East,308.36,10.83
+1143,2025-02-21,Electronics,Consumer,South,509.23,149.96
+1144,2025-04-06,Beauty,Consumer,North,521.12,185.19
+1145,2025-08-10,Beauty,Corporate,South,1174.95,163.81
+1146,2025-08-19,Apparel,Small Business,West,258.03,15.6
+1147,2025-08-25,Home Decor,Consumer,East,969.03,38.06
+1148,2025-05-23,Apparel,Small Business,East,434.32,92.58
+1149,2025-06-20,Apparel,Small Business,South,890.5,295.98
+1150,2025-01-29,Home Decor,Corporate,West,533.01,27.18
+1151,2025-02-05,Electronics,Corporate,North,715.11,53.86
+1152,2025-01-13,Beauty,Small Business,North,1007.5,315.58
+1153,2025-06-09,Home Decor,Consumer,East,974.79,228.8
+1154,2025-11-23,Beauty,Small Business,South,1046.39,25.18
+1155,2025-07-06,Electronics,Consumer,South,118.56,-18.18
+1156,2025-08-31,Electronics,Consumer,North,845.86,103.36
+1157,2025-03-27,Electronics,Corporate,West,210.99,17.54
+1158,2025-10-11,Home Decor,Consumer,West,528.19,157.45
+1159,2025-03-07,Beauty,Consumer,North,680.88,214.44
+1160,2025-06-19,Electronics,Small Business,North,513.15,73.59
+1161,2025-02-14,Beauty,Corporate,South,647.55,228.68
+1162,2025-03-03,Home Decor,Consumer,West,1196.01,184.26
+1163,2025-05-14,Beauty,Consumer,North,205.5,47.37
+1164,2025-10-11,Electronics,Corporate,North,826.77,162.69
+1165,2025-01-28,Beauty,Small Business,East,505.4,164.86
+1166,2025-04-18,Apparel,Corporate,North,202.96,32.8
+1167,2025-02-13,Electronics,Corporate,North,232.55,-13.8
+1168,2025-12-06,Electronics,Consumer,West,1141.66,400.58
+1169,2025-10-13,Beauty,Consumer,South,1061.54,343.09
+1170,2025-11-27,Beauty,Small Business,West,1093.1,316.5
+1171,2025-05-08,Electronics,Consumer,South,1190.26,141.29
+1172,2025-12-14,Apparel,Consumer,East,289.56,52.53
+1173,2025-08-19,Beauty,Corporate,North,458.76,133.8
+1174,2025-07-09,Beauty,Consumer,East,819.6,104.01
+1175,2025-08-13,Beauty,Small Business,South,606.37,207.56
+1176,2025-10-10,Apparel,Corporate,West,531.15,2.46
+1177,2025-05-01,Home Decor,Small Business,West,461.48,46.65
+1178,2025-04-26,Home Decor,Corporate,East,732.85,130.95
+1179,2025-08-21,Home Decor,Consumer,South,711.93,156.73
+1180,2025-09-16,Apparel,Corporate,East,235.68,47.85
+1181,2025-12-25,Apparel,Corporate,East,592.5,26.23
+1182,2025-07-17,Electronics,Consumer,North,686.49,243.1
+1183,2025-05-17,Beauty,Consumer,East,705.83,21.49
+1184,2025-11-14,Apparel,Small Business,North,291.62,9.0
+1185,2025-06-14,Apparel,Small Business,North,903.61,15.68
+1186,2025-08-13,Home Decor,Consumer,West,78.98,-1.43
+1187,2025-11-03,Home Decor,Consumer,North,458.06,124.29
+1188,2025-08-22,Electronics,Consumer,North,947.24,238.18
+1189,2025-06-21,Electronics,Corporate,West,698.48,195.66
+1190,2025-06-01,Electronics,Corporate,East,350.34,13.68
+1191,2025-11-11,Electronics,Corporate,South,849.2,183.69
+1192,2025-06-09,Home Decor,Consumer,South,702.5,131.28
+1193,2025-04-06,Home Decor,Small Business,South,965.68,188.46
+1194,2025-08-21,Electronics,Consumer,East,895.28,24.34
+1195,2025-06-29,Apparel,Corporate,North,751.62,213.72
+1196,2025-04-23,Electronics,Corporate,South,611.4,134.63
+1197,2025-11-14,Beauty,Consumer,East,203.16,22.05
+1198,2025-02-21,Beauty,Consumer,North,350.53,66.42
+1199,2025-09-25,Electronics,Corporate,West,531.96,20.97
+1200,2025-10-22,Home Decor,Corporate,South,739.19,177.53
+1201,2025-04-23,Electronics,Corporate,North,640.76,29.05
+1202,2025-04-11,Apparel,Consumer,South,381.41,129.28
+1203,2025-04-23,Apparel,Corporate,South,57.43,8.71
+1204,2025-03-22,Electronics,Corporate,South,620.68,37.34
+1205,2025-07-06,Apparel,Small Business,North,378.47,99.08
+1206,2025-04-23,Electronics,Consumer,East,894.8,186.33
+1207,2025-01-02,Electronics,Small Business,North,77.54,-10.49
+1208,2025-05-10,Apparel,Small Business,South,722.55,164.31
+1209,2025-08-08,Home Decor,Corporate,North,1132.7,110.49
+1210,2025-02-23,Apparel,Consumer,West,250.57,41.17
+1211,2025-12-09,Home Decor,Corporate,East,592.4,149.41
+1212,2025-08-12,Beauty,Consumer,North,155.14,59.78
+1213,2025-08-13,Electronics,Small Business,West,769.53,168.0
+1214,2025-05-06,Home Decor,Consumer,East,683.11,112.46
+1215,2025-05-10,Apparel,Corporate,West,518.47,121.62
+1216,2025-02-22,Home Decor,Corporate,East,649.58,48.33
+1217,2025-06-21,Beauty,Corporate,North,1081.06,249.03
+1218,2025-08-06,Apparel,Consumer,West,275.74,27.16
+1219,2025-06-09,Apparel,Small Business,South,75.95,3.36
+1220,2025-07-17,Apparel,Small Business,West,1040.91,185.86
+1221,2025-09-04,Beauty,Consumer,East,713.68,223.53
+1222,2025-11-20,Beauty,Corporate,North,1074.26,347.6
+1223,2025-07-22,Apparel,Small Business,East,736.49,25.97
+1224,2025-07-03,Apparel,Corporate,West,981.69,62.51
+1225,2025-05-03,Electronics,Consumer,West,544.12,46.6
+1226,2025-09-12,Electronics,Corporate,South,912.34,295.68
+1227,2025-10-21,Apparel,Small Business,North,1100.0,77.25
+1228,2025-10-07,Electronics,Small Business,North,707.94,181.77
+1229,2025-11-21,Home Decor,Corporate,West,257.9,9.05
+1230,2025-04-08,Electronics,Consumer,North,359.12,92.05
+1231,2025-07-17,Home Decor,Corporate,South,278.44,42.66
+1232,2025-08-28,Apparel,Consumer,East,333.89,97.66
+1233,2025-05-24,Beauty,Corporate,North,402.38,28.02
+1234,2025-04-07,Electronics,Small Business,West,688.4,146.41
+1235,2025-07-20,Home Decor,Consumer,East,726.19,61.15
+1236,2025-05-04,Beauty,Consumer,East,540.47,122.57
+1237,2025-07-06,Electronics,Consumer,South,757.73,252.04
+1238,2025-11-22,Beauty,Small Business,West,143.81,-6.66
+1239,2025-12-15,Home Decor,Corporate,North,150.96,33.65
+1240,2025-09-16,Home Decor,Small Business,West,247.6,54.23
+1241,2025-05-28,Beauty,Consumer,East,645.79,57.96
+1242,2025-09-09,Electronics,Corporate,West,296.09,29.57
+1243,2025-12-12,Apparel,Small Business,North,375.78,-9.52
+1244,2025-05-27,Beauty,Consumer,North,510.36,142.28
+1245,2025-05-28,Electronics,Consumer,South,983.65,308.11
+1246,2025-12-18,Apparel,Small Business,North,65.94,-33.24
+1247,2025-07-18,Beauty,Small Business,North,796.79,168.36
+1248,2025-11-04,Electronics,Small Business,West,819.21,233.05
+1249,2025-05-08,Beauty,Consumer,West,968.45,330.55
+1250,2025-02-08,Apparel,Small Business,East,1122.67,210.63
+1251,2025-12-04,Apparel,Consumer,South,73.16,7.54
+1252,2025-12-26,Apparel,Small Business,West,226.85,20.78
+1253,2025-05-09,Electronics,Consumer,North,1069.1,177.71
+1254,2025-09-24,Beauty,Consumer,East,577.3,168.72
+1255,2025-05-31,Beauty,Corporate,West,699.28,133.14
+1256,2025-10-25,Apparel,Small Business,South,812.48,165.39
+1257,2025-04-09,Apparel,Small Business,South,830.93,158.75
+1258,2025-09-20,Apparel,Consumer,East,1121.5,362.03
+1259,2025-09-09,Home Decor,Consumer,East,1196.49,367.69
+1260,2025-05-24,Apparel,Consumer,East,878.18,131.16
+1261,2025-12-12,Apparel,Corporate,East,380.3,30.19
+1262,2025-04-22,Apparel,Corporate,East,1061.72,230.22
+1263,2025-03-01,Apparel,Consumer,North,106.6,-9.33
+1264,2025-01-02,Home Decor,Small Business,North,315.74,17.11
+1265,2025-10-31,Electronics,Small Business,West,1081.99,310.06
+1266,2025-09-11,Electronics,Corporate,South,344.62,29.92
+1267,2025-05-20,Home Decor,Corporate,North,303.75,47.94
+1268,2025-02-06,Apparel,Consumer,North,208.84,-22.78
+1269,2025-06-09,Apparel,Small Business,North,1037.98,136.78
+1270,2025-01-09,Apparel,Consumer,West,625.07,220.57
+1271,2025-08-21,Home Decor,Corporate,East,826.13,102.41
+1272,2025-04-09,Apparel,Small Business,West,324.93,28.05
+1273,2025-05-27,Home Decor,Small Business,South,921.75,157.39
+1274,2025-10-31,Home Decor,Corporate,South,924.01,145.1
+1275,2025-07-27,Apparel,Consumer,South,409.49,17.08
+1276,2025-05-11,Beauty,Consumer,South,522.29,56.15
+1277,2025-06-01,Home Decor,Small Business,North,291.14,34.28
+1278,2025-02-23,Electronics,Corporate,North,1173.05,239.34
+1279,2025-04-30,Electronics,Small Business,West,792.44,103.24
+1280,2025-06-10,Electronics,Corporate,East,1124.73,198.73
+1281,2025-04-26,Apparel,Consumer,South,398.89,135.02
+1282,2025-03-16,Home Decor,Corporate,West,949.17,172.75
+1283,2025-04-23,Home Decor,Consumer,North,930.74,124.65
+1284,2025-04-14,Home Decor,Corporate,North,845.4,87.58
+1285,2025-12-06,Electronics,Small Business,East,1160.48,210.2
+1286,2025-09-11,Home Decor,Consumer,East,502.59,137.86
+1287,2025-08-15,Electronics,Small Business,East,200.32,-12.08
+1288,2025-04-22,Home Decor,Small Business,West,822.47,219.21
+1289,2025-04-09,Electronics,Consumer,North,888.71,47.31
+1290,2025-06-02,Beauty,Consumer,North,711.32,130.26
+1291,2025-12-15,Electronics,Small Business,East,287.84,50.56
+1292,2025-12-04,Beauty,Small Business,South,630.12,69.97
+1293,2025-07-13,Home Decor,Small Business,East,409.02,56.42
+1294,2025-11-06,Beauty,Small Business,West,541.59,60.06
+1295,2025-06-12,Apparel,Consumer,East,792.0,195.77
+1296,2025-07-27,Apparel,Consumer,East,907.0,51.48
+1297,2025-06-18,Apparel,Small Business,West,317.06,109.87
+1298,2025-06-10,Home Decor,Corporate,East,516.12,11.74
+1299,2025-03-09,Home Decor,Corporate,North,359.54,113.96
+1300,2025-10-16,Home Decor,Consumer,South,278.43,14.87
+1301,2025-10-04,Apparel,Small Business,East,950.9,279.23
+1302,2025-10-31,Electronics,Small Business,West,1095.64,148.19
+1303,2025-05-15,Home Decor,Consumer,South,475.77,129.44
+1304,2025-07-14,Apparel,Corporate,West,913.97,70.2
+1305,2025-05-08,Apparel,Corporate,South,1081.54,88.14
+1306,2025-02-02,Apparel,Corporate,South,1023.04,218.29
+1307,2025-06-25,Apparel,Consumer,East,260.24,-10.76
+1308,2025-01-22,Beauty,Corporate,North,1149.74,119.53
+1309,2025-08-26,Electronics,Consumer,East,483.18,173.2
+1310,2025-06-07,Home Decor,Consumer,West,440.13,156.77
+1311,2025-02-07,Home Decor,Small Business,West,121.8,13.19
+1312,2025-08-18,Home Decor,Corporate,South,609.1,182.19
+1313,2025-12-31,Beauty,Consumer,South,175.37,22.35
+1314,2025-02-20,Electronics,Corporate,North,335.82,36.23
+1315,2025-09-21,Apparel,Corporate,East,414.48,100.2
+1316,2025-10-10,Home Decor,Small Business,West,980.15,259.02
+1317,2025-01-27,Apparel,Corporate,South,1056.81,381.48
+1318,2025-08-14,Apparel,Small Business,North,397.84,8.24
+1319,2025-10-04,Home Decor,Consumer,West,1037.5,274.01
+1320,2025-10-13,Home Decor,Corporate,South,1035.82,27.6
+1321,2025-04-07,Home Decor,Consumer,West,929.35,55.14
+1322,2025-10-11,Electronics,Corporate,North,218.7,3.37
+1323,2025-11-13,Home Decor,Consumer,North,843.87,302.86
+1324,2025-10-31,Electronics,Corporate,West,1136.78,350.37
+1325,2025-05-27,Home Decor,Corporate,East,834.92,239.11
+1326,2025-01-04,Apparel,Corporate,West,431.36,54.04
+1327,2025-02-04,Apparel,Corporate,South,625.67,74.97
+1328,2025-07-11,Apparel,Corporate,East,792.58,36.53
+1329,2025-02-18,Electronics,Corporate,South,637.16,57.81
+1330,2025-01-17,Apparel,Corporate,West,187.95,9.7
+1331,2025-06-21,Home Decor,Corporate,East,408.87,98.51
+1332,2025-08-08,Home Decor,Corporate,South,972.76,216.1
+1333,2025-06-07,Beauty,Consumer,West,1040.63,31.07
+1334,2025-02-15,Electronics,Small Business,West,207.9,-21.66
+1335,2025-01-06,Apparel,Corporate,East,1145.24,96.09
+1336,2025-04-09,Apparel,Small Business,West,428.15,66.59
+1337,2025-08-21,Home Decor,Corporate,North,811.66,274.52
+1338,2025-02-06,Electronics,Corporate,South,914.6,246.95
+1339,2025-10-07,Electronics,Consumer,South,983.74,324.07
+1340,2025-12-15,Beauty,Consumer,West,1137.61,220.07
+1341,2025-10-29,Home Decor,Small Business,West,409.86,55.74
+1342,2025-06-30,Home Decor,Consumer,North,1037.28,69.3
+1343,2025-04-05,Home Decor,Consumer,East,201.44,58.69
+1344,2025-04-09,Apparel,Small Business,West,860.8,270.75
+1345,2025-07-07,Electronics,Consumer,West,903.27,63.86
+1346,2025-04-26,Home Decor,Corporate,West,829.38,164.44
+1347,2025-07-10,Apparel,Small Business,West,340.16,65.03
+1348,2025-09-10,Beauty,Small Business,South,1054.0,267.32
+1349,2025-06-10,Electronics,Corporate,West,244.19,63.49
+1350,2025-09-13,Home Decor,Consumer,South,111.68,24.63
+1351,2025-11-19,Home Decor,Small Business,West,875.08,201.84
+1352,2025-05-08,Apparel,Small Business,East,596.8,36.69
+1353,2025-01-18,Home Decor,Corporate,North,1026.46,33.31
+1354,2025-10-08,Home Decor,Corporate,East,490.91,19.11
+1355,2025-08-11,Apparel,Consumer,West,243.52,-22.72
+1356,2025-02-23,Apparel,Small Business,West,1011.91,278.05
+1357,2025-02-27,Home Decor,Consumer,West,681.25,173.06
+1358,2025-11-19,Beauty,Consumer,East,267.58,2.27
+1359,2025-12-26,Apparel,Corporate,West,878.44,268.86
+1360,2025-06-23,Home Decor,Small Business,East,637.78,64.52
+1361,2025-10-07,Electronics,Small Business,South,744.96,84.7
+1362,2025-04-24,Beauty,Small Business,North,580.03,40.65
+1363,2025-10-15,Electronics,Corporate,North,1003.02,155.83
+1364,2025-12-08,Electronics,Corporate,East,1004.0,121.81
+1365,2025-05-31,Electronics,Corporate,South,865.8,177.59
+1366,2025-05-07,Apparel,Corporate,East,171.21,0.83
+1367,2025-06-04,Electronics,Corporate,South,1014.68,366.46
+1368,2025-09-30,Electronics,Small Business,West,821.66,13.62
+1369,2025-04-14,Electronics,Consumer,South,851.58,67.84
+1370,2025-10-26,Electronics,Small Business,South,467.43,-6.47
+1371,2025-09-03,Apparel,Consumer,South,1061.17,257.43
+1372,2025-06-25,Apparel,Corporate,North,884.18,16.94
+1373,2025-02-08,Home Decor,Consumer,South,179.48,35.13
+1374,2025-06-19,Home Decor,Small Business,West,518.94,93.05
+1375,2025-09-04,Apparel,Small Business,West,1069.34,221.82
+1376,2025-01-26,Electronics,Consumer,West,104.28,-11.75
+1377,2025-12-21,Home Decor,Corporate,South,1155.63,78.64
+1378,2025-11-02,Beauty,Corporate,East,831.04,95.37
+1379,2025-01-13,Apparel,Small Business,East,776.08,122.73
+1380,2025-11-12,Electronics,Consumer,West,361.14,46.2
+1381,2025-11-09,Home Decor,Corporate,North,336.11,15.03
+1382,2025-02-05,Home Decor,Corporate,East,1133.37,72.07
+1383,2025-06-22,Home Decor,Small Business,South,393.01,128.97
+1384,2025-01-20,Electronics,Corporate,East,941.83,49.65
+1385,2025-11-17,Electronics,Consumer,West,502.09,127.76
+1386,2025-09-21,Electronics,Small Business,North,210.14,31.1
+1387,2025-05-22,Beauty,Small Business,East,62.32,-5.99
+1388,2025-05-23,Apparel,Consumer,East,675.9,50.57
+1389,2025-04-02,Electronics,Small Business,West,1172.15,76.46
+1390,2025-12-20,Electronics,Corporate,North,474.51,135.94
+1391,2025-11-18,Apparel,Corporate,North,460.77,82.65
+1392,2025-10-15,Electronics,Consumer,West,445.71,131.56
+1393,2025-08-03,Electronics,Corporate,South,648.63,215.61
+1394,2025-12-08,Beauty,Consumer,East,556.76,115.87
+1395,2025-02-20,Electronics,Consumer,South,1061.9,77.11
+1396,2025-06-02,Apparel,Corporate,East,631.35,64.64
+1397,2025-07-05,Beauty,Consumer,East,633.92,184.08
+1398,2025-03-04,Home Decor,Corporate,South,209.13,8.58
+1399,2025-07-09,Electronics,Small Business,West,1180.15,75.1
+1400,2025-05-05,Electronics,Small Business,West,337.47,50.11
+1401,2025-05-30,Beauty,Consumer,East,134.37,-11.89
+1402,2025-11-10,Beauty,Corporate,West,812.62,270.07
+1403,2025-02-27,Apparel,Corporate,East,734.67,186.17
+1404,2025-12-08,Electronics,Small Business,West,527.42,40.6
+1405,2025-11-01,Apparel,Small Business,East,535.52,202.88
+1406,2025-06-29,Beauty,Corporate,West,952.82,106.16
+1407,2025-06-19,Apparel,Consumer,North,275.07,8.12
+1408,2025-11-22,Beauty,Small Business,South,993.29,162.64
+1409,2025-09-28,Beauty,Consumer,North,796.06,12.04
+1410,2025-02-23,Apparel,Consumer,South,531.82,117.34
+1411,2025-04-11,Apparel,Small Business,South,576.73,35.39
+1412,2025-09-21,Home Decor,Consumer,East,345.14,53.84
+1413,2025-02-22,Electronics,Consumer,South,914.93,135.69
+1414,2025-03-01,Apparel,Corporate,North,639.81,201.44
+1415,2025-04-18,Home Decor,Consumer,North,418.98,91.02
+1416,2025-01-05,Beauty,Corporate,West,735.46,65.1
+1417,2025-04-13,Beauty,Small Business,North,1195.09,166.96
+1418,2025-07-15,Apparel,Small Business,West,550.55,78.18
+1419,2025-09-19,Electronics,Corporate,South,1108.8,64.92
+1420,2025-12-31,Electronics,Small Business,North,446.77,119.49
+1421,2025-12-16,Electronics,Consumer,South,112.94,-12.94
+1422,2025-02-16,Apparel,Consumer,North,284.88,32.96
+1423,2025-12-21,Apparel,Consumer,North,531.5,57.38
+1424,2025-11-07,Beauty,Small Business,West,302.58,-18.82
+1425,2025-11-04,Home Decor,Consumer,South,50.26,6.58
+1426,2025-05-24,Beauty,Small Business,North,1102.25,97.13
+1427,2025-09-26,Beauty,Consumer,East,1020.46,381.93
+1428,2025-05-04,Home Decor,Corporate,South,903.64,245.41
+1429,2025-04-16,Beauty,Small Business,South,242.99,18.22
+1430,2025-06-07,Home Decor,Small Business,South,188.42,21.2
+1431,2025-05-27,Electronics,Consumer,West,127.75,40.08
+1432,2025-05-25,Apparel,Small Business,East,882.63,215.26
+1433,2025-04-30,Home Decor,Small Business,South,1118.13,83.69
+1434,2025-11-15,Apparel,Corporate,North,545.12,95.13
+1435,2025-10-02,Apparel,Corporate,North,187.01,32.84
+1436,2025-04-02,Apparel,Consumer,West,639.25,130.37
+1437,2025-02-27,Home Decor,Corporate,North,451.16,114.88
+1438,2025-12-12,Home Decor,Consumer,South,481.05,136.73
+1439,2025-08-17,Apparel,Consumer,North,764.53,273.51
+1440,2025-04-27,Home Decor,Consumer,South,876.53,295.82
+1441,2025-11-14,Home Decor,Small Business,North,177.19,6.55
+1442,2025-10-06,Electronics,Corporate,East,90.93,-14.93
+1443,2025-05-07,Apparel,Consumer,West,1193.48,353.94
+1444,2025-05-09,Electronics,Corporate,West,317.64,76.86
+1445,2025-02-27,Apparel,Consumer,East,111.91,-0.61
+1446,2025-05-02,Apparel,Corporate,East,268.36,20.52
+1447,2025-01-01,Home Decor,Corporate,West,94.8,-5.88
+1448,2025-08-27,Home Decor,Consumer,East,500.58,136.06
+1449,2025-10-17,Beauty,Small Business,South,972.76,44.85
+1450,2025-04-06,Beauty,Corporate,North,442.43,86.03
+1451,2025-05-06,Beauty,Small Business,West,560.81,27.78
+1452,2025-04-28,Beauty,Small Business,East,826.92,132.61
+1453,2025-02-17,Electronics,Consumer,South,635.23,14.51
+1454,2025-03-30,Electronics,Consumer,West,1040.66,185.49
+1455,2025-08-25,Home Decor,Consumer,East,1045.94,216.18
+1456,2025-09-29,Electronics,Corporate,West,61.4,3.28
+1457,2025-07-08,Home Decor,Consumer,East,944.75,222.54
+1458,2025-07-11,Home Decor,Consumer,West,579.84,154.12
+1459,2025-03-10,Home Decor,Corporate,South,1187.17,139.06
+1460,2025-10-05,Apparel,Corporate,South,605.72,25.14
+1461,2025-12-15,Apparel,Consumer,North,1184.93,408.01
+1462,2025-09-04,Home Decor,Consumer,West,917.75,76.62
+1463,2025-03-17,Beauty,Consumer,North,335.9,95.73
+1464,2025-06-03,Home Decor,Consumer,West,669.15,197.81
+1465,2025-05-24,Beauty,Small Business,East,1190.96,237.1
+1466,2025-03-27,Electronics,Small Business,East,1036.16,393.6
+1467,2025-07-04,Beauty,Consumer,North,161.97,-5.28
+1468,2025-10-12,Apparel,Small Business,West,862.33,129.44
+1469,2025-08-08,Home Decor,Corporate,North,447.42,86.36
+1470,2025-03-10,Electronics,Small Business,South,58.03,-15.18
+1471,2025-02-16,Home Decor,Small Business,North,514.0,157.28
+1472,2025-04-04,Electronics,Consumer,North,319.97,10.9
+1473,2025-08-26,Electronics,Small Business,East,991.7,224.06
+1474,2025-07-23,Apparel,Small Business,North,437.93,95.75
+1475,2025-08-06,Home Decor,Small Business,West,1001.65,277.63
+1476,2025-12-07,Apparel,Small Business,East,50.69,-9.98
+1477,2025-02-08,Beauty,Corporate,North,403.99,31.58
+1478,2025-04-10,Home Decor,Consumer,South,327.34,68.16
+1479,2025-10-16,Apparel,Consumer,North,318.6,11.76
+1480,2025-09-11,Electronics,Corporate,North,128.41,20.81
+1481,2025-08-10,Apparel,Small Business,North,265.19,63.94
+1482,2025-12-23,Home Decor,Corporate,East,688.88,174.25
+1483,2025-01-23,Beauty,Small Business,West,385.07,114.78
+1484,2025-09-07,Beauty,Corporate,South,530.0,17.76
+1485,2025-01-10,Home Decor,Consumer,North,483.4,95.95
+1486,2025-09-03,Electronics,Consumer,West,1057.29,356.87
+1487,2025-11-21,Beauty,Consumer,West,1091.09,173.36
+1488,2025-04-10,Apparel,Small Business,East,616.9,238.33
+1489,2025-10-17,Electronics,Small Business,South,429.68,60.42
+1490,2025-06-29,Electronics,Corporate,East,172.82,-10.17
+1491,2025-08-11,Apparel,Corporate,West,1146.41,202.61
+1492,2025-09-07,Electronics,Consumer,West,119.26,24.24
+1493,2025-05-27,Beauty,Small Business,West,392.3,30.9
+1494,2025-04-06,Home Decor,Corporate,East,392.78,102.62
+1495,2025-09-14,Electronics,Small Business,South,418.46,149.96
+1496,2025-11-21,Beauty,Small Business,North,238.93,-5.61
+1497,2025-01-04,Home Decor,Consumer,East,950.64,67.01
+1498,2025-01-16,Home Decor,Consumer,West,190.87,46.27
+1499,2025-10-07,Electronics,Small Business,East,780.14,110.89
+1500,2025-12-02,Electronics,Small Business,West,192.42,60.46
+1501,2025-09-04,Apparel,Small Business,North,131.12,20.72
+1502,2025-09-15,Home Decor,Small Business,North,1095.84,191.6
+1503,2025-06-09,Apparel,Consumer,South,268.65,70.82
+1504,2025-12-06,Apparel,Corporate,West,994.44,177.04
+1505,2025-06-01,Apparel,Consumer,South,676.33,133.36
+1506,2025-06-27,Electronics,Corporate,South,139.53,-10.63
+1507,2025-06-12,Home Decor,Small Business,North,1148.77,162.41
+1508,2025-02-02,Beauty,Corporate,East,334.01,65.34
+1509,2025-06-28,Apparel,Consumer,East,1038.59,344.89
+1510,2025-04-11,Apparel,Consumer,South,244.13,31.96
+1511,2025-09-25,Electronics,Small Business,North,1032.03,238.14
+1512,2025-11-19,Home Decor,Consumer,West,65.21,13.4
+1513,2025-03-06,Apparel,Small Business,East,638.55,70.57
+1514,2025-06-17,Beauty,Consumer,South,934.86,126.05
+1515,2025-11-26,Apparel,Consumer,East,1125.01,397.99
+1516,2025-02-12,Beauty,Small Business,East,1095.58,319.55
+1517,2025-02-13,Apparel,Corporate,West,992.57,203.12
+1518,2025-10-12,Electronics,Consumer,North,1071.42,251.17
+1519,2025-01-12,Home Decor,Corporate,West,279.1,-11.52
+1520,2025-04-05,Electronics,Consumer,North,376.81,82.64
+1521,2025-10-29,Electronics,Consumer,East,382.31,68.23
+1522,2025-09-10,Beauty,Consumer,South,483.61,95.96
+1523,2025-08-30,Home Decor,Consumer,West,502.32,51.93
+1524,2025-02-04,Home Decor,Corporate,North,676.24,30.51
+1525,2025-08-03,Electronics,Corporate,East,233.86,-15.32
+1526,2025-12-03,Home Decor,Consumer,North,844.93,276.2
+1527,2025-03-31,Electronics,Consumer,North,242.7,30.05
+1528,2025-09-21,Electronics,Corporate,North,406.85,58.76
+1529,2025-04-03,Apparel,Small Business,East,628.85,38.29
+1530,2025-03-31,Electronics,Small Business,South,965.91,50.97
+1531,2025-04-25,Apparel,Corporate,South,900.39,250.36
+1532,2025-04-15,Electronics,Consumer,South,792.36,178.54
+1533,2025-07-15,Electronics,Consumer,North,229.14,8.43
+1534,2025-11-10,Electronics,Small Business,East,679.1,83.83
+1535,2025-04-24,Apparel,Small Business,North,150.56,23.99
+1536,2025-03-16,Apparel,Corporate,South,483.97,22.41
+1537,2025-08-05,Home Decor,Small Business,South,525.54,26.62
+1538,2025-10-04,Home Decor,Corporate,East,95.78,1.08
+1539,2025-09-06,Apparel,Small Business,North,365.09,11.38
+1540,2025-06-13,Electronics,Small Business,West,1149.0,128.55
+1541,2025-12-23,Home Decor,Small Business,West,1146.68,294.32
+1542,2025-07-11,Beauty,Consumer,South,455.18,123.11
+1543,2025-08-15,Apparel,Consumer,East,99.57,10.48
+1544,2025-06-26,Home Decor,Consumer,North,255.96,9.18
+1545,2025-04-09,Beauty,Small Business,North,501.05,7.14
+1546,2025-02-05,Apparel,Corporate,South,1139.95,124.58
+1547,2025-04-06,Electronics,Corporate,South,212.38,58.77
+1548,2025-06-01,Apparel,Corporate,North,928.04,234.15
+1549,2025-05-31,Apparel,Corporate,North,174.98,51.53
+1550,2025-07-09,Home Decor,Consumer,South,1178.45,46.8
+1551,2025-08-12,Home Decor,Consumer,North,488.86,78.21
+1552,2025-02-06,Home Decor,Small Business,West,941.52,19.93
+1553,2025-09-25,Apparel,Small Business,South,443.98,95.87
+1554,2025-07-02,Home Decor,Corporate,North,771.82,262.54
+1555,2025-01-13,Beauty,Consumer,South,270.82,84.28
+1556,2025-10-06,Apparel,Corporate,East,217.92,31.6
+1557,2025-08-05,Electronics,Small Business,South,1128.77,225.89
+1558,2025-12-21,Apparel,Small Business,South,1105.29,414.03
+1559,2025-12-27,Electronics,Corporate,East,1070.59,296.1
+1560,2025-10-13,Apparel,Small Business,West,769.25,53.17
+1561,2025-09-30,Apparel,Corporate,North,979.51,198.73
+1562,2025-03-03,Electronics,Consumer,East,129.39,16.89
+1563,2025-03-25,Home Decor,Corporate,South,435.01,61.92
+1564,2025-08-05,Electronics,Consumer,North,410.76,70.2
+1565,2025-12-08,Electronics,Consumer,East,780.99,149.52
+1566,2025-07-06,Home Decor,Small Business,North,459.35,70.64
+1567,2025-01-19,Home Decor,Small Business,North,220.78,6.44
+1568,2025-06-26,Beauty,Small Business,East,735.94,148.65
+1569,2025-04-10,Home Decor,Corporate,North,986.54,335.56
+1570,2025-08-21,Home Decor,Corporate,West,489.44,96.26
+1571,2025-03-17,Apparel,Small Business,East,202.11,32.44
+1572,2025-09-22,Electronics,Corporate,West,276.19,57.23
+1573,2025-10-11,Beauty,Small Business,South,323.11,74.71
+1574,2025-07-25,Apparel,Corporate,North,394.88,21.9
+1575,2025-08-11,Apparel,Consumer,South,789.21,23.17
+1576,2025-02-21,Electronics,Consumer,South,741.09,196.65
+1577,2025-12-05,Home Decor,Small Business,North,850.49,269.53
+1578,2025-05-24,Home Decor,Corporate,East,466.88,149.14
+1579,2025-03-10,Beauty,Corporate,North,997.6,358.34
+1580,2025-04-09,Electronics,Consumer,South,284.7,71.37
+1581,2025-01-25,Home Decor,Consumer,South,589.4,115.95
+1582,2025-02-22,Beauty,Small Business,East,971.08,30.54
+1583,2025-05-31,Home Decor,Consumer,North,257.18,-9.33
+1584,2025-05-24,Home Decor,Small Business,South,176.34,31.95
+1585,2025-02-26,Electronics,Consumer,West,1066.24,246.73
+1586,2025-02-08,Beauty,Consumer,South,444.37,98.39
+1587,2025-04-19,Electronics,Corporate,South,836.45,239.53
+1588,2025-06-30,Apparel,Consumer,East,79.15,-4.12
+1589,2025-02-11,Apparel,Consumer,West,843.55,188.97
+1590,2025-07-05,Electronics,Small Business,South,413.52,25.91
+1591,2025-08-11,Apparel,Consumer,South,114.1,-2.95
+1592,2025-05-02,Electronics,Small Business,West,751.28,194.74
+1593,2025-05-13,Electronics,Consumer,North,326.92,73.61
+1594,2025-06-12,Apparel,Consumer,North,494.83,171.78
+1595,2025-08-03,Beauty,Small Business,South,142.67,-21.43
+1596,2025-08-09,Apparel,Corporate,South,219.24,13.89
+1597,2025-08-23,Home Decor,Small Business,North,392.67,40.4
+1598,2025-11-27,Electronics,Small Business,East,153.22,18.4
+1599,2025-05-26,Electronics,Small Business,West,1097.45,339.79
+1600,2025-08-27,Electronics,Corporate,West,56.95,-12.37
+1601,2025-03-17,Electronics,Consumer,East,606.44,206.57
+1602,2025-01-09,Home Decor,Small Business,East,191.73,9.79
+1603,2025-03-15,Home Decor,Small Business,East,403.83,103.48
+1604,2025-09-10,Home Decor,Corporate,East,1114.97,76.86
+1605,2025-08-18,Electronics,Small Business,East,235.95,35.58
+1606,2025-01-07,Home Decor,Consumer,East,1160.71,185.2
+1607,2025-06-23,Beauty,Corporate,West,286.66,6.09
+1608,2025-05-21,Electronics,Consumer,East,902.8,187.21
+1609,2025-06-17,Beauty,Consumer,North,678.68,232.77
+1610,2025-06-19,Beauty,Corporate,East,1067.15,27.17
+1611,2025-10-10,Electronics,Small Business,East,687.09,98.41
+1612,2025-05-02,Apparel,Consumer,West,664.74,205.65
+1613,2025-07-13,Apparel,Consumer,West,274.78,49.36
+1614,2025-01-05,Apparel,Consumer,East,241.16,28.75
+1615,2025-01-29,Home Decor,Consumer,West,1103.96,207.09
+1616,2025-06-14,Home Decor,Corporate,South,427.01,44.94
+1617,2025-12-05,Home Decor,Corporate,West,477.89,170.95
+1618,2025-05-16,Home Decor,Consumer,West,923.8,286.86
+1619,2025-12-31,Apparel,Small Business,West,439.65,79.16
+1620,2025-11-17,Apparel,Consumer,West,1144.87,420.9
+1621,2025-12-08,Home Decor,Small Business,North,898.62,155.67
+1622,2025-05-25,Apparel,Consumer,North,737.04,42.95
+1623,2025-11-23,Electronics,Small Business,North,1063.03,146.75
+1624,2025-08-05,Electronics,Consumer,East,107.05,-25.33
+1625,2025-10-28,Beauty,Small Business,East,345.62,23.23
+1626,2025-05-12,Home Decor,Consumer,South,584.79,180.52
+1627,2025-10-19,Electronics,Consumer,North,311.03,55.86
+1628,2025-03-11,Electronics,Small Business,East,905.49,91.67
+1629,2025-09-09,Electronics,Corporate,West,1107.09,275.84
+1630,2025-10-02,Beauty,Small Business,West,537.34,121.46
+1631,2025-12-30,Apparel,Corporate,North,443.45,129.8
+1632,2025-07-01,Beauty,Consumer,South,1155.78,384.59
+1633,2025-06-16,Apparel,Small Business,South,561.58,112.48
+1634,2025-04-01,Home Decor,Small Business,West,612.41,183.54
+1635,2025-07-21,Home Decor,Small Business,South,454.4,106.03
+1636,2025-12-12,Apparel,Corporate,North,1095.98,241.32
+1637,2025-01-19,Electronics,Corporate,West,704.3,34.24
+1638,2025-02-08,Beauty,Consumer,East,926.5,69.26
+1639,2025-05-06,Beauty,Corporate,East,983.58,207.7
+1640,2025-06-22,Home Decor,Corporate,South,443.13,45.68
+1641,2025-05-21,Beauty,Consumer,West,548.75,-0.57
+1642,2025-08-30,Beauty,Small Business,West,1025.74,265.73
+1643,2025-08-08,Apparel,Small Business,East,467.74,20.51
+1644,2025-05-06,Electronics,Consumer,West,963.03,229.73
+1645,2025-02-27,Home Decor,Small Business,West,1132.14,263.22
+1646,2025-05-28,Home Decor,Corporate,West,766.69,267.06
+1647,2025-11-13,Electronics,Consumer,South,902.87,161.71
+1648,2025-12-27,Electronics,Consumer,West,975.86,23.92
+1649,2025-01-01,Apparel,Consumer,North,1021.8,234.45
+1650,2025-12-14,Electronics,Small Business,South,504.31,126.17
+1651,2025-07-09,Apparel,Consumer,West,108.95,40.3
+1652,2025-07-10,Beauty,Consumer,West,512.16,72.6
+1653,2025-11-08,Beauty,Consumer,North,824.82,130.85
+1654,2025-04-27,Electronics,Small Business,South,567.9,163.92
+1655,2025-05-14,Beauty,Corporate,East,911.31,80.07
+1656,2025-02-27,Electronics,Consumer,East,460.53,88.76
+1657,2025-02-13,Electronics,Corporate,South,779.96,108.17
+1658,2025-06-22,Apparel,Small Business,West,264.38,9.5
+1659,2025-06-09,Home Decor,Small Business,West,911.77,154.49
+1660,2025-06-22,Home Decor,Small Business,East,677.55,52.83
+1661,2025-11-13,Apparel,Small Business,East,284.67,66.85
+1662,2025-10-30,Electronics,Corporate,East,385.7,140.92
+1663,2025-05-29,Electronics,Consumer,North,910.9,107.58
+1664,2025-03-21,Home Decor,Small Business,East,604.99,172.16
+1665,2025-08-01,Apparel,Small Business,North,298.44,19.16
+1666,2025-07-22,Apparel,Corporate,South,1162.36,263.29
+1667,2025-09-09,Electronics,Corporate,West,872.39,63.52
+1668,2025-08-17,Home Decor,Small Business,East,1150.71,412.7
+1669,2025-06-13,Electronics,Consumer,West,541.17,127.46
+1670,2025-08-15,Electronics,Consumer,West,596.37,118.02
+1671,2025-05-27,Apparel,Small Business,East,1082.65,334.48
+1672,2025-01-20,Electronics,Corporate,East,653.81,172.78
+1673,2025-02-16,Electronics,Small Business,South,863.37,290.67
+1674,2025-08-21,Apparel,Small Business,North,340.0,76.15
+1675,2025-11-01,Apparel,Corporate,North,563.74,202.94
+1676,2025-01-14,Apparel,Small Business,West,191.97,-1.74
+1677,2025-05-23,Electronics,Small Business,East,286.88,-11.78
+1678,2025-01-01,Electronics,Small Business,South,51.08,-24.59
+1679,2025-02-23,Electronics,Corporate,South,95.15,-26.48
+1680,2025-09-16,Electronics,Consumer,South,1173.88,292.11
+1681,2025-05-24,Apparel,Consumer,South,328.71,61.4
+1682,2025-01-12,Beauty,Corporate,South,812.81,183.34
+1683,2025-11-26,Apparel,Consumer,North,1014.96,43.33
+1684,2025-08-12,Apparel,Small Business,North,683.26,58.82
+1685,2025-09-29,Home Decor,Consumer,North,226.12,11.09
+1686,2025-12-24,Apparel,Small Business,East,887.33,300.36
+1687,2025-06-05,Home Decor,Consumer,West,740.29,113.75
+1688,2025-01-08,Home Decor,Corporate,South,890.94,137.27
+1689,2025-05-02,Home Decor,Consumer,East,935.21,238.77
+1690,2025-12-14,Electronics,Consumer,South,1171.72,273.46
+1691,2025-06-13,Home Decor,Consumer,North,709.6,98.3
+1692,2025-03-31,Beauty,Corporate,East,442.89,72.13
+1693,2025-05-16,Electronics,Consumer,North,795.73,84.68
+1694,2025-07-05,Electronics,Corporate,South,128.71,44.11
+1695,2025-11-12,Home Decor,Small Business,South,1082.01,89.91
+1696,2025-06-27,Apparel,Consumer,West,187.29,23.26
+1697,2025-01-28,Apparel,Corporate,South,427.02,2.45
+1698,2025-08-08,Apparel,Corporate,North,988.11,80.68
+1699,2025-12-23,Electronics,Consumer,South,736.91,232.92
+1700,2025-02-10,Apparel,Small Business,West,502.68,24.51
+1701,2025-08-16,Home Decor,Corporate,West,594.45,12.02
+1702,2025-07-11,Beauty,Consumer,North,1032.73,218.34
+1703,2025-05-25,Apparel,Small Business,East,441.01,-22.54
+1704,2025-07-20,Electronics,Corporate,South,1050.1,55.24
+1705,2025-07-31,Electronics,Corporate,West,151.35,32.16
+1706,2025-08-08,Electronics,Small Business,South,943.32,264.05
+1707,2025-08-28,Home Decor,Small Business,South,1024.68,366.57
+1708,2025-02-15,Electronics,Consumer,East,259.09,55.77
+1709,2025-02-04,Apparel,Consumer,West,544.9,155.55
+1710,2025-09-10,Home Decor,Corporate,South,240.32,-25.55
+1711,2025-03-23,Electronics,Small Business,West,862.59,257.07
+1712,2025-09-13,Electronics,Small Business,North,665.65,198.43
+1713,2025-07-16,Electronics,Small Business,North,780.62,246.29
+1714,2025-10-30,Beauty,Corporate,South,275.96,29.06
+1715,2025-01-10,Electronics,Small Business,West,293.51,-0.01
+1716,2025-11-08,Apparel,Small Business,South,97.72,10.14
+1717,2025-10-13,Beauty,Corporate,West,420.38,97.12
+1718,2025-08-30,Apparel,Consumer,West,693.71,250.0
+1719,2025-09-08,Beauty,Consumer,East,1036.63,63.62
+1720,2025-12-31,Home Decor,Corporate,East,816.97,80.48
+1721,2025-01-05,Beauty,Small Business,East,550.71,26.27
+1722,2025-04-29,Electronics,Corporate,South,1146.09,335.15
+1723,2025-10-16,Electronics,Consumer,East,877.13,80.71
+1724,2025-03-06,Apparel,Consumer,East,1119.69,70.6
+1725,2025-05-26,Beauty,Corporate,North,656.73,242.06
+1726,2025-08-12,Beauty,Corporate,West,347.74,-20.9
+1727,2025-08-27,Electronics,Consumer,West,110.75,26.53
+1728,2025-06-26,Electronics,Corporate,East,885.0,131.2
+1729,2025-09-24,Beauty,Consumer,West,189.5,24.99
+1730,2025-12-07,Electronics,Corporate,North,398.19,79.53
+1731,2025-10-09,Apparel,Corporate,North,662.34,210.02
+1732,2025-03-04,Beauty,Corporate,East,699.08,249.29
+1733,2025-08-05,Home Decor,Consumer,North,740.67,33.93
+1734,2025-12-08,Home Decor,Corporate,West,241.19,-21.29
+1735,2025-11-11,Home Decor,Consumer,South,486.7,62.03
+1736,2025-10-10,Electronics,Consumer,West,759.77,202.4
+1737,2025-06-26,Beauty,Corporate,South,1165.29,377.79
+1738,2025-04-08,Home Decor,Corporate,East,886.78,169.77
+1739,2025-04-15,Beauty,Consumer,South,1110.99,242.92
+1740,2025-04-09,Electronics,Consumer,North,926.54,58.47
+1741,2025-11-07,Beauty,Small Business,West,730.47,228.91
+1742,2025-01-06,Home Decor,Consumer,South,270.83,103.19
+1743,2025-07-16,Electronics,Small Business,West,816.69,82.36
+1744,2025-12-17,Electronics,Small Business,East,766.89,148.61
+1745,2025-05-13,Apparel,Small Business,East,742.84,54.49
+1746,2025-12-24,Apparel,Corporate,North,613.25,115.3
+1747,2025-09-16,Beauty,Corporate,East,657.96,147.12
+1748,2025-01-23,Electronics,Consumer,South,434.61,0.19
+1749,2025-02-22,Electronics,Small Business,East,647.21,125.57
+1750,2025-06-14,Home Decor,Corporate,North,277.19,39.91
+1751,2025-07-21,Home Decor,Corporate,West,975.95,218.26
+1752,2025-03-24,Home Decor,Corporate,West,263.64,19.21
+1753,2025-05-25,Beauty,Corporate,East,147.71,-26.83
+1754,2025-03-26,Beauty,Corporate,South,551.68,134.46
+1755,2025-03-19,Beauty,Small Business,North,807.05,221.87
+1756,2025-01-01,Apparel,Small Business,South,553.37,81.8
+1757,2025-02-20,Home Decor,Small Business,North,368.27,13.51
+1758,2025-06-22,Home Decor,Small Business,East,691.9,193.38
+1759,2025-07-24,Home Decor,Consumer,North,449.05,144.98
+1760,2025-09-17,Beauty,Small Business,North,1122.8,118.93
+1761,2025-10-15,Electronics,Corporate,East,1111.04,168.5
+1762,2025-02-03,Home Decor,Small Business,South,627.73,24.34
+1763,2025-12-14,Electronics,Consumer,East,427.07,99.1
+1764,2025-04-05,Home Decor,Corporate,North,897.7,45.25
+1765,2025-03-13,Beauty,Small Business,East,92.22,15.37
+1766,2025-02-08,Apparel,Small Business,North,595.98,151.13
+1767,2025-06-03,Electronics,Small Business,East,436.77,90.79
+1768,2025-09-07,Beauty,Corporate,West,1108.62,182.93
+1769,2025-06-11,Apparel,Corporate,West,63.8,-15.96
+1770,2025-04-28,Electronics,Consumer,East,685.74,147.42
+1771,2025-09-16,Electronics,Corporate,South,901.76,26.2
+1772,2025-11-02,Electronics,Corporate,North,607.77,10.45
+1773,2025-09-25,Electronics,Small Business,West,148.21,18.83
+1774,2025-02-23,Beauty,Corporate,South,1168.33,48.6
+1775,2025-08-24,Home Decor,Small Business,North,645.71,179.52
+1776,2025-08-10,Beauty,Small Business,West,756.31,250.88
+1777,2025-09-08,Home Decor,Corporate,West,322.1,17.36
+1778,2025-11-09,Electronics,Consumer,East,606.02,90.4
+1779,2025-04-22,Home Decor,Consumer,North,543.52,111.1
+1780,2025-09-12,Electronics,Corporate,South,136.13,33.13
+1781,2025-10-30,Home Decor,Consumer,South,172.08,58.24
+1782,2025-07-26,Beauty,Small Business,South,1013.09,302.2
+1783,2025-08-17,Home Decor,Small Business,North,325.79,20.89
+1784,2025-12-07,Apparel,Corporate,South,274.2,43.78
+1785,2025-03-07,Electronics,Consumer,South,630.65,89.06
+1786,2025-03-16,Electronics,Consumer,South,934.06,153.05
+1787,2025-04-13,Electronics,Small Business,East,121.24,-28.34
+1788,2025-07-11,Apparel,Corporate,East,713.33,80.77
+1789,2025-09-09,Electronics,Consumer,North,187.09,16.91
+1790,2025-08-14,Home Decor,Corporate,North,91.93,-23.93
+1791,2025-10-21,Apparel,Consumer,South,110.66,-4.95
+1792,2025-11-02,Home Decor,Small Business,East,1009.29,156.83
+1793,2025-04-08,Electronics,Small Business,West,185.67,16.0
+1794,2025-12-04,Electronics,Corporate,West,101.92,5.2
+1795,2025-10-13,Beauty,Small Business,South,553.58,35.17
+1796,2025-12-01,Apparel,Consumer,South,1020.59,88.85
+1797,2025-12-13,Home Decor,Small Business,East,351.77,39.06
+1798,2025-11-04,Electronics,Corporate,East,534.97,177.11
+1799,2025-09-06,Beauty,Corporate,East,95.91,-4.92
+1800,2025-06-15,Apparel,Corporate,North,566.44,93.28
+1801,2025-12-01,Home Decor,Consumer,North,714.26,135.39
+1802,2025-01-30,Beauty,Consumer,South,706.54,106.4
+1803,2025-09-04,Electronics,Consumer,North,432.29,141.36
+1804,2025-04-16,Home Decor,Consumer,East,412.86,56.2
+1805,2025-02-20,Apparel,Consumer,East,172.62,-14.53
+1806,2025-03-22,Electronics,Small Business,North,471.82,34.98
+1807,2025-05-13,Beauty,Consumer,West,164.42,14.37
+1808,2025-10-12,Apparel,Consumer,South,931.59,314.84
+1809,2025-05-18,Apparel,Small Business,West,1161.22,144.86
+1810,2025-07-03,Electronics,Consumer,South,1165.59,388.03
+1811,2025-11-26,Electronics,Corporate,West,1044.83,316.4
+1812,2025-09-30,Home Decor,Consumer,North,740.91,52.62
+1813,2025-12-06,Apparel,Consumer,South,856.0,20.52
+1814,2025-03-10,Electronics,Corporate,South,377.99,11.96
+1815,2025-02-03,Home Decor,Corporate,South,775.39,222.45
+1816,2025-09-19,Apparel,Corporate,East,574.0,32.26
+1817,2025-02-22,Electronics,Corporate,East,604.32,96.64
+1818,2025-07-24,Apparel,Consumer,West,921.44,199.29
+1819,2025-05-06,Electronics,Corporate,North,374.21,87.24
+1820,2025-08-23,Beauty,Corporate,East,415.75,22.76
+1821,2025-02-12,Home Decor,Small Business,South,1113.34,182.57
+1822,2025-08-28,Electronics,Corporate,East,114.66,19.3
+1823,2025-04-21,Home Decor,Corporate,North,608.48,112.86
+1824,2025-09-06,Home Decor,Small Business,East,1099.72,355.81
+1825,2025-05-31,Apparel,Small Business,South,751.92,82.76
+1826,2025-07-02,Apparel,Consumer,West,678.37,219.37
+1827,2025-12-02,Apparel,Small Business,South,337.21,51.96
+1828,2025-04-05,Electronics,Consumer,North,444.77,65.4
+1829,2025-01-08,Electronics,Small Business,West,1029.86,291.96
+1830,2025-12-26,Electronics,Small Business,East,693.1,95.69
+1831,2025-07-03,Apparel,Consumer,East,641.95,32.76
+1832,2025-10-08,Beauty,Small Business,East,164.52,-1.98
+1833,2025-07-14,Home Decor,Consumer,West,68.43,-2.69
+1834,2025-12-18,Electronics,Small Business,South,1158.24,283.03
+1835,2025-07-14,Apparel,Corporate,West,483.53,78.2
+1836,2025-06-04,Beauty,Small Business,West,743.7,253.43
+1837,2025-04-03,Apparel,Consumer,North,141.67,-11.98
+1838,2025-06-09,Beauty,Small Business,West,835.58,39.81
+1839,2025-03-02,Electronics,Consumer,East,1122.45,218.44
+1840,2025-05-02,Electronics,Consumer,South,712.02,218.08
+1841,2025-02-20,Beauty,Corporate,South,195.03,28.78
+1842,2025-10-04,Apparel,Corporate,South,718.98,128.17
+1843,2025-01-05,Home Decor,Consumer,East,931.3,319.52
+1844,2025-04-02,Apparel,Small Business,East,517.38,26.79
+1845,2025-06-19,Beauty,Consumer,East,1061.81,204.57
+1846,2025-11-13,Apparel,Consumer,East,795.99,274.96
+1847,2025-01-22,Apparel,Small Business,East,1084.14,348.24
+1848,2025-11-22,Home Decor,Small Business,West,767.03,206.39
+1849,2025-01-01,Home Decor,Small Business,East,200.98,57.86
+1850,2025-05-13,Home Decor,Small Business,East,406.15,6.22
+1851,2025-08-21,Beauty,Consumer,East,282.06,58.31
+1852,2025-01-12,Beauty,Consumer,East,1095.15,172.49
+1853,2025-12-12,Beauty,Corporate,South,924.46,56.77
+1854,2025-02-15,Electronics,Consumer,East,827.86,71.0
+1855,2025-02-03,Apparel,Small Business,West,396.11,68.69
+1856,2025-03-19,Apparel,Corporate,West,261.65,0.49
+1857,2025-08-06,Apparel,Small Business,West,919.92,129.96
+1858,2025-10-28,Apparel,Consumer,North,595.28,37.77
+1859,2025-03-14,Beauty,Corporate,South,309.66,8.42
+1860,2025-10-09,Home Decor,Small Business,East,759.12,141.87
+1861,2025-09-06,Home Decor,Corporate,North,96.38,13.39
+1862,2025-02-16,Electronics,Corporate,East,425.1,51.81
+1863,2025-05-01,Home Decor,Consumer,North,588.84,159.23
+1864,2025-08-02,Apparel,Small Business,North,220.15,61.04
+1865,2025-08-27,Apparel,Corporate,West,1182.35,354.13
+1866,2025-02-25,Electronics,Corporate,West,290.46,45.66
+1867,2025-12-16,Electronics,Small Business,North,199.91,27.81
+1868,2025-04-17,Apparel,Corporate,West,284.07,7.5
+1869,2025-11-15,Electronics,Corporate,North,934.42,79.6
+1870,2025-02-17,Electronics,Corporate,South,539.33,51.41
+1871,2025-03-02,Electronics,Small Business,West,700.23,192.84
+1872,2025-12-03,Electronics,Small Business,West,74.16,-14.22
+1873,2025-01-26,Electronics,Small Business,West,89.6,-8.46
+1874,2025-10-19,Home Decor,Small Business,South,562.7,22.17
+1875,2025-09-14,Home Decor,Consumer,North,989.15,332.35
+1876,2025-01-08,Beauty,Corporate,East,1068.02,278.51
+1877,2025-04-23,Home Decor,Small Business,West,149.71,-15.77
+1878,2025-12-21,Apparel,Corporate,North,669.12,161.49
+1879,2025-09-10,Electronics,Corporate,South,1100.21,253.43
+1880,2025-06-29,Electronics,Consumer,East,496.17,138.29
+1881,2025-07-26,Apparel,Small Business,West,1004.0,124.49
+1882,2025-10-30,Electronics,Small Business,South,203.75,68.38
+1883,2025-05-07,Home Decor,Corporate,South,1125.7,128.38
+1884,2025-02-25,Apparel,Small Business,East,914.14,253.35
+1885,2025-08-02,Apparel,Corporate,North,1132.53,55.55
+1886,2025-01-14,Electronics,Corporate,West,828.11,137.37
+1887,2025-01-28,Home Decor,Consumer,West,467.91,34.19
+1888,2025-03-19,Apparel,Consumer,North,1128.91,245.18
+1889,2025-08-04,Electronics,Consumer,North,366.9,9.44
+1890,2025-12-31,Apparel,Corporate,North,432.0,97.4
+1891,2025-06-03,Apparel,Small Business,East,855.93,88.29
+1892,2025-01-14,Beauty,Consumer,East,930.11,250.16
+1893,2025-07-06,Electronics,Small Business,West,1118.81,360.1
+1894,2025-11-08,Beauty,Consumer,East,285.52,51.54
+1895,2025-01-07,Home Decor,Consumer,South,967.7,283.48
+1896,2025-01-03,Home Decor,Corporate,West,899.33,219.43
+1897,2025-04-21,Electronics,Consumer,East,123.36,7.04
+1898,2025-08-26,Apparel,Consumer,North,495.31,136.13
+1899,2025-12-29,Electronics,Corporate,South,375.18,54.16
+1900,2025-08-27,Home Decor,Small Business,North,400.16,90.45
+1901,2025-10-01,Electronics,Consumer,West,1180.39,346.6
+1902,2025-10-21,Beauty,Corporate,North,789.19,97.29
+1903,2025-08-15,Apparel,Consumer,East,875.33,117.66
+1904,2025-01-15,Apparel,Corporate,East,1173.11,214.05
+1905,2025-07-11,Electronics,Small Business,West,483.78,149.93
+1906,2025-04-29,Electronics,Small Business,North,972.12,358.65
+1907,2025-01-28,Apparel,Corporate,West,549.71,129.43
+1908,2025-07-21,Home Decor,Corporate,North,1049.96,280.31
+1909,2025-02-08,Electronics,Corporate,South,257.76,86.49
+1910,2025-09-30,Apparel,Small Business,East,1139.84,87.61
+1911,2025-08-19,Beauty,Consumer,West,301.59,1.54
+1912,2025-03-27,Apparel,Small Business,South,425.15,125.95
+1913,2025-05-06,Apparel,Corporate,South,919.62,283.23
+1914,2025-10-27,Beauty,Corporate,West,502.82,156.99
+1915,2025-01-25,Electronics,Small Business,West,749.44,121.03
+1916,2025-05-25,Apparel,Corporate,South,561.26,17.47
+1917,2025-01-13,Beauty,Small Business,North,903.73,167.99
+1918,2025-07-31,Electronics,Corporate,South,312.58,26.12
+1919,2025-01-25,Apparel,Consumer,West,117.23,-18.86
+1920,2025-03-09,Apparel,Consumer,South,394.92,82.93
+1921,2025-03-08,Apparel,Corporate,North,595.45,35.88
+1922,2025-08-21,Apparel,Small Business,East,243.22,77.73
+1923,2025-04-19,Beauty,Consumer,East,458.02,46.57
+1924,2025-05-26,Apparel,Small Business,South,509.98,114.4
+1925,2025-04-21,Electronics,Corporate,North,116.0,-18.13
+1926,2025-08-16,Beauty,Small Business,East,720.8,103.17
+1927,2025-04-21,Electronics,Consumer,South,1066.99,80.56
+1928,2025-02-03,Home Decor,Small Business,South,224.5,57.31
+1929,2025-04-21,Home Decor,Small Business,North,737.48,218.99
+1930,2025-09-21,Home Decor,Corporate,West,814.45,161.59
+1931,2025-08-24,Home Decor,Corporate,South,532.23,45.67
+1932,2025-03-24,Beauty,Corporate,West,856.26,282.71
+1933,2025-02-11,Apparel,Consumer,West,522.34,59.59
+1934,2025-04-11,Apparel,Consumer,East,630.33,62.19
+1935,2025-01-06,Electronics,Corporate,West,58.46,-12.96
+1936,2025-06-29,Beauty,Corporate,North,845.48,286.42
+1937,2025-10-09,Beauty,Consumer,East,810.54,1.98
+1938,2025-11-16,Apparel,Consumer,East,94.16,-18.9
+1939,2025-08-14,Electronics,Consumer,East,473.49,171.56
+1940,2025-11-11,Electronics,Consumer,South,1175.89,93.7
+1941,2025-12-31,Electronics,Corporate,South,533.85,13.98
+1942,2025-08-17,Electronics,Consumer,West,627.24,155.32
+1943,2025-10-16,Home Decor,Corporate,East,1096.42,364.96
+1944,2025-05-30,Beauty,Small Business,East,874.85,173.18
+1945,2025-10-04,Home Decor,Small Business,North,719.38,252.91
+1946,2025-07-17,Electronics,Consumer,West,967.48,267.55
+1947,2025-03-11,Electronics,Small Business,North,1044.02,49.72
+1948,2025-04-22,Electronics,Small Business,West,575.42,183.06
+1949,2025-01-04,Electronics,Small Business,West,596.37,75.07
+1950,2025-12-16,Electronics,Consumer,South,493.96,28.31
+1951,2025-11-27,Electronics,Consumer,South,1161.71,235.99
+1952,2025-11-14,Apparel,Small Business,North,851.74,132.77
+1953,2025-12-16,Beauty,Corporate,West,145.71,-19.44
+1954,2025-04-05,Home Decor,Small Business,East,1042.4,32.0
+1955,2025-06-01,Home Decor,Consumer,South,602.64,81.97
+1956,2025-11-07,Beauty,Consumer,East,129.07,31.67
+1957,2025-05-17,Electronics,Consumer,North,682.17,121.7
+1958,2025-09-04,Electronics,Small Business,South,529.74,181.06
+1959,2025-08-31,Beauty,Corporate,South,1059.41,119.65
+1960,2025-01-31,Electronics,Consumer,West,284.59,37.88
+1961,2025-02-09,Apparel,Consumer,North,1000.43,96.78
+1962,2025-08-17,Apparel,Small Business,West,691.34,36.35
+1963,2025-02-05,Home Decor,Corporate,South,112.8,15.8
+1964,2025-08-11,Home Decor,Small Business,North,1167.62,341.54
+1965,2025-01-06,Apparel,Consumer,South,639.51,234.01
+1966,2025-11-18,Electronics,Corporate,North,384.51,117.6
+1967,2025-08-08,Electronics,Corporate,South,589.82,59.19
+1968,2025-03-16,Apparel,Consumer,East,1036.54,340.98
+1969,2025-01-04,Home Decor,Corporate,East,400.64,31.26
+1970,2025-12-01,Electronics,Corporate,West,271.58,7.18
+1971,2025-05-14,Beauty,Small Business,East,198.43,64.95
+1972,2025-04-28,Home Decor,Consumer,South,392.54,103.54
+1973,2025-04-04,Beauty,Consumer,South,947.06,72.51
+1974,2025-03-03,Apparel,Consumer,East,592.37,92.7
+1975,2025-07-13,Apparel,Consumer,West,311.6,9.8
+1976,2025-12-01,Home Decor,Consumer,East,241.11,48.75
+1977,2025-07-22,Beauty,Corporate,North,432.64,69.17
+1978,2025-01-26,Electronics,Small Business,North,1130.91,428.22
+1979,2025-06-22,Apparel,Consumer,North,444.48,29.42
+1980,2025-10-27,Electronics,Small Business,East,1186.34,189.95
+1981,2025-05-13,Home Decor,Small Business,East,608.02,84.15
+1982,2025-11-22,Home Decor,Corporate,East,256.04,14.21
+1983,2025-04-28,Beauty,Consumer,North,1074.81,156.12
+1984,2025-11-20,Beauty,Corporate,West,579.41,147.47
+1985,2025-10-02,Electronics,Consumer,South,866.12,266.11
+1986,2025-07-31,Electronics,Corporate,East,1181.27,425.11
+1987,2025-08-13,Apparel,Small Business,West,107.7,34.84
+1988,2025-01-20,Home Decor,Consumer,South,161.2,52.32
+1989,2025-04-23,Electronics,Small Business,South,878.53,187.69
+1990,2025-05-20,Apparel,Small Business,South,374.1,78.37
+1991,2025-02-16,Home Decor,Corporate,West,261.95,6.26
+1992,2025-01-01,Beauty,Consumer,West,95.27,14.5
+1993,2025-03-31,Electronics,Small Business,North,75.12,2.62
+1994,2025-05-22,Home Decor,Corporate,West,940.66,162.35
+1995,2025-11-16,Home Decor,Consumer,West,204.6,-11.39
+1996,2025-02-07,Apparel,Consumer,West,587.88,196.37
+1997,2025-10-20,Home Decor,Small Business,South,746.78,86.89
+1998,2025-05-19,Apparel,Consumer,East,542.6,44.33
+1999,2025-12-22,Electronics,Small Business,North,81.17,-22.4
+2000,2025-11-29,Beauty,Consumer,East,951.03,27.14
+2001,2025-09-16,Home Decor,Corporate,East,62.09,-7.44
+2002,2025-06-10,Electronics,Small Business,West,926.17,81.99
+2003,2025-06-27,Apparel,Small Business,North,1077.3,218.21
+2004,2025-01-10,Electronics,Consumer,East,547.77,108.43
+2005,2025-09-18,Electronics,Consumer,East,665.87,209.61
+2006,2025-05-18,Beauty,Small Business,North,598.53,175.9
+2007,2025-06-21,Home Decor,Consumer,West,497.59,82.24
+2008,2025-01-13,Apparel,Corporate,East,1070.54,157.64
+2009,2025-06-17,Electronics,Consumer,South,1078.02,147.88
+2010,2025-05-10,Apparel,Corporate,East,436.19,116.13
+2011,2025-03-25,Electronics,Corporate,South,757.33,38.14
+2012,2025-11-17,Home Decor,Corporate,West,1115.94,59.35
+2013,2025-11-15,Beauty,Corporate,East,1156.37,349.54
+2014,2025-04-11,Apparel,Corporate,North,635.3,118.07
+2015,2025-11-25,Home Decor,Consumer,North,570.75,39.75
+2016,2025-09-30,Home Decor,Corporate,East,370.5,5.72
+2017,2025-09-22,Beauty,Consumer,West,1152.7,396.51
+2018,2025-02-07,Home Decor,Corporate,West,214.24,32.27
+2019,2025-04-04,Apparel,Small Business,North,716.8,189.16
+2020,2025-04-05,Apparel,Corporate,East,374.93,75.48
+2021,2025-11-01,Electronics,Small Business,West,370.86,51.27
+2022,2025-03-10,Electronics,Corporate,North,515.71,191.51
+2023,2025-11-14,Apparel,Corporate,South,1198.61,443.02
+2024,2025-08-24,Electronics,Corporate,East,113.21,10.94
+2025,2025-11-30,Electronics,Small Business,South,715.32,197.57
+2026,2025-05-17,Beauty,Small Business,South,144.96,10.96
+2027,2025-03-17,Apparel,Corporate,West,227.7,-16.75
+2028,2025-02-04,Apparel,Consumer,West,555.5,116.01
+2029,2025-01-01,Apparel,Corporate,West,637.03,98.92
+2030,2025-10-23,Apparel,Small Business,East,347.61,93.5
+2031,2025-11-16,Electronics,Corporate,South,413.93,2.62
+2032,2025-03-01,Home Decor,Small Business,East,150.01,-5.8
+2033,2025-11-16,Electronics,Small Business,West,398.7,126.52
+2034,2025-12-15,Home Decor,Small Business,South,1161.54,386.34
+2035,2025-11-24,Apparel,Corporate,East,1136.41,95.96
+2036,2025-09-24,Home Decor,Small Business,East,435.11,30.54
+2037,2025-12-27,Home Decor,Small Business,North,706.48,164.09
+2038,2025-08-17,Home Decor,Corporate,East,1096.03,92.82
+2039,2025-09-27,Electronics,Small Business,West,57.11,-17.05
+2040,2025-11-12,Home Decor,Corporate,East,982.29,322.53
+2041,2025-10-13,Electronics,Small Business,South,1140.62,95.96
+2042,2025-10-18,Electronics,Consumer,East,155.02,5.33
+2043,2025-08-01,Electronics,Consumer,North,235.66,-4.56
+2044,2025-06-14,Home Decor,Small Business,South,1154.86,376.94
+2045,2025-01-05,Apparel,Consumer,South,668.17,41.04
+2046,2025-12-05,Electronics,Corporate,North,66.33,-27.58
+2047,2025-03-19,Home Decor,Consumer,West,346.28,70.07
+2048,2025-03-03,Apparel,Small Business,South,567.44,123.95
+2049,2025-05-12,Electronics,Small Business,West,846.85,31.27
+2050,2025-03-30,Beauty,Corporate,South,893.13,74.04
+2051,2025-08-25,Home Decor,Small Business,South,1194.73,446.78
+2052,2025-02-11,Home Decor,Corporate,West,380.64,97.43
+2053,2025-03-30,Apparel,Consumer,South,668.95,188.95
+2054,2025-10-23,Electronics,Consumer,West,663.32,27.8
+2055,2025-11-24,Apparel,Corporate,North,516.49,69.08
+2056,2025-10-22,Home Decor,Corporate,West,244.54,51.88
+2057,2025-04-14,Beauty,Small Business,North,1174.08,145.24
+2058,2025-01-14,Electronics,Consumer,South,1031.31,377.3
+2059,2025-10-15,Home Decor,Corporate,West,623.08,161.46
+2060,2025-06-28,Apparel,Consumer,South,743.73,15.27
+2061,2025-05-05,Electronics,Corporate,West,311.35,107.99
+2062,2025-12-19,Home Decor,Consumer,North,675.36,248.49
+2063,2025-01-23,Apparel,Small Business,North,849.22,42.89
+2064,2025-03-04,Beauty,Consumer,West,642.44,125.97
+2065,2025-05-23,Home Decor,Consumer,North,1188.83,147.49
+2066,2025-06-02,Apparel,Consumer,South,753.04,118.82
+2067,2025-05-25,Beauty,Consumer,South,476.62,14.31
+2068,2025-08-13,Beauty,Consumer,East,937.97,205.76
+2069,2025-11-05,Electronics,Small Business,North,246.03,89.14
+2070,2025-04-14,Apparel,Corporate,South,492.19,103.46
+2071,2025-04-14,Home Decor,Consumer,West,449.0,13.63
+2072,2025-02-08,Beauty,Small Business,North,546.58,126.09
+2073,2025-07-17,Home Decor,Consumer,South,949.05,123.29
+2074,2025-05-14,Electronics,Consumer,North,606.8,183.08
+2075,2025-03-08,Apparel,Corporate,West,963.12,175.28
+2076,2025-06-28,Home Decor,Consumer,South,712.96,75.23
+2077,2025-02-11,Beauty,Small Business,East,443.38,40.48
+2078,2025-01-15,Beauty,Small Business,East,981.48,284.38
+2079,2025-04-21,Apparel,Corporate,North,324.03,25.15
+2080,2025-06-06,Electronics,Consumer,West,308.04,72.37
+2081,2025-10-16,Apparel,Small Business,South,630.18,68.39
+2082,2025-08-19,Electronics,Consumer,West,349.98,23.76
+2083,2025-06-06,Electronics,Consumer,South,60.45,-29.76
+2084,2025-02-07,Beauty,Consumer,North,795.54,289.5
+2085,2025-04-07,Electronics,Corporate,South,637.76,215.29
+2086,2025-10-16,Home Decor,Consumer,West,562.35,20.06
+2087,2025-09-11,Beauty,Small Business,West,1162.01,187.13
+2088,2025-07-15,Home Decor,Consumer,North,706.88,42.55
+2089,2025-03-27,Electronics,Small Business,West,1042.95,233.8
+2090,2025-11-18,Beauty,Consumer,South,210.37,14.13
+2091,2025-01-10,Electronics,Small Business,North,704.59,252.88
+2092,2025-01-05,Apparel,Small Business,South,1048.18,345.63
+2093,2025-05-03,Beauty,Consumer,West,720.57,96.98
+2094,2025-11-26,Beauty,Consumer,North,875.72,155.1
+2095,2025-12-19,Apparel,Small Business,South,477.85,138.58
+2096,2025-04-28,Home Decor,Corporate,West,156.32,22.47
+2097,2025-10-21,Electronics,Consumer,West,576.59,7.07
+2098,2025-06-08,Beauty,Corporate,East,503.65,38.68
+2099,2025-10-30,Beauty,Consumer,West,1047.12,159.09
+2100,2025-08-16,Home Decor,Consumer,South,330.59,18.16
+2101,2025-12-31,Electronics,Consumer,North,1161.74,92.66
+2102,2025-08-04,Electronics,Consumer,East,1151.86,43.66
+2103,2025-07-03,Electronics,Corporate,West,334.78,65.21
+2104,2025-01-15,Apparel,Consumer,West,450.26,41.16
+2105,2025-06-06,Home Decor,Small Business,West,1079.89,63.32
+2106,2025-05-16,Beauty,Small Business,South,1161.62,151.8
+2107,2025-09-18,Apparel,Corporate,East,559.95,173.08
+2108,2025-06-06,Electronics,Consumer,South,419.15,120.39
+2109,2025-02-16,Apparel,Small Business,East,655.01,124.5
+2110,2025-11-20,Home Decor,Corporate,North,840.93,142.08
+2111,2025-11-28,Apparel,Consumer,South,364.5,93.94
+2112,2025-06-22,Apparel,Small Business,South,896.94,90.3
+2113,2025-05-10,Beauty,Small Business,North,109.41,-8.89
+2114,2025-04-05,Beauty,Corporate,East,106.69,9.56
+2115,2025-04-25,Electronics,Consumer,West,494.23,52.2
+2116,2025-08-31,Electronics,Consumer,North,456.49,44.67
+2117,2025-10-19,Apparel,Small Business,West,412.98,123.77
+2118,2025-10-09,Electronics,Small Business,West,614.67,125.08
+2119,2025-10-26,Home Decor,Small Business,North,418.84,73.84
+2120,2025-10-10,Electronics,Consumer,East,271.1,73.63
+2121,2025-03-10,Apparel,Corporate,West,405.89,14.5
+2122,2025-05-28,Electronics,Corporate,North,1171.14,133.35
+2123,2025-01-11,Apparel,Consumer,South,522.78,129.11
+2124,2025-09-11,Beauty,Corporate,South,561.42,142.51
+2125,2025-11-26,Electronics,Small Business,South,713.03,30.06
+2126,2025-12-26,Electronics,Corporate,North,1180.84,219.77
+2127,2025-02-07,Home Decor,Corporate,South,327.84,41.59
+2128,2025-05-14,Beauty,Corporate,West,833.47,229.88
+2129,2025-07-19,Electronics,Small Business,South,873.38,232.22
+2130,2025-01-23,Home Decor,Consumer,South,748.42,111.44
+2131,2025-10-30,Electronics,Small Business,West,151.87,-16.82
+2132,2025-12-12,Apparel,Consumer,South,828.4,162.05
+2133,2025-10-29,Home Decor,Consumer,West,123.71,-31.36
+2134,2025-12-29,Apparel,Consumer,South,735.56,232.66
+2135,2025-08-06,Beauty,Corporate,West,900.52,182.45
+2136,2025-05-21,Electronics,Corporate,South,292.62,24.62
+2137,2025-04-14,Beauty,Consumer,West,1017.87,322.79
+2138,2025-07-29,Electronics,Consumer,North,84.91,-12.99
+2139,2025-04-21,Beauty,Corporate,West,1020.38,141.05
+2140,2025-04-14,Apparel,Small Business,South,579.38,180.12
+2141,2025-11-12,Beauty,Consumer,South,300.23,95.79
+2142,2025-06-20,Electronics,Small Business,East,203.84,25.51
+2143,2025-12-22,Electronics,Corporate,West,1146.3,55.35
+2144,2025-11-20,Home Decor,Consumer,North,133.57,24.17
+2145,2025-05-13,Home Decor,Small Business,West,278.96,54.02
+2146,2025-10-20,Electronics,Small Business,West,450.0,15.75
+2147,2025-11-24,Home Decor,Small Business,North,763.27,56.32
+2148,2025-05-07,Electronics,Corporate,West,676.52,236.91
+2149,2025-04-16,Home Decor,Corporate,North,194.49,-28.19
+2150,2025-04-02,Beauty,Small Business,North,383.19,86.44
+2151,2025-10-14,Home Decor,Small Business,West,324.56,64.3
+2152,2025-02-20,Electronics,Corporate,West,295.57,26.26
+2153,2025-01-29,Home Decor,Small Business,South,522.82,5.36
+2154,2025-10-23,Electronics,Small Business,South,859.64,242.27
+2155,2025-10-24,Beauty,Corporate,East,300.07,45.71
+2156,2025-08-02,Electronics,Small Business,East,471.68,80.72
+2157,2025-09-24,Apparel,Small Business,West,499.56,124.3
+2158,2025-09-14,Beauty,Small Business,North,1172.93,299.25
+2159,2025-10-29,Beauty,Corporate,East,1147.87,424.96
+2160,2025-04-11,Apparel,Small Business,West,970.16,180.82
+2161,2025-12-12,Beauty,Corporate,East,327.91,17.2
+2162,2025-04-20,Beauty,Corporate,North,128.24,35.7
+2163,2025-07-01,Apparel,Consumer,West,414.44,73.69
+2164,2025-11-09,Apparel,Consumer,North,356.81,5.29
+2165,2025-01-01,Apparel,Small Business,West,631.81,46.92
+2166,2025-11-15,Home Decor,Corporate,East,944.39,303.88
+2167,2025-02-24,Apparel,Consumer,South,1037.07,157.31
+2168,2025-05-29,Home Decor,Small Business,East,1021.59,272.49
+2169,2025-11-05,Electronics,Consumer,East,463.63,98.82
+2170,2025-05-17,Electronics,Consumer,South,840.32,89.52
+2171,2025-07-21,Electronics,Corporate,South,409.76,92.68
+2172,2025-11-09,Electronics,Corporate,West,120.04,-13.63
+2173,2025-04-27,Electronics,Consumer,West,856.8,158.24
+2174,2025-06-03,Apparel,Consumer,North,61.3,-28.87
+2175,2025-10-18,Electronics,Corporate,North,520.56,70.23
+2176,2025-03-04,Beauty,Small Business,East,428.79,129.54
+2177,2025-09-01,Electronics,Corporate,South,847.38,255.41
+2178,2025-01-25,Electronics,Consumer,North,931.18,265.23
+2179,2025-03-31,Apparel,Small Business,East,399.71,-22.4
+2180,2025-03-16,Apparel,Consumer,South,983.37,115.83
+2181,2025-10-21,Electronics,Small Business,West,388.0,79.87
+2182,2025-07-29,Beauty,Consumer,East,563.28,166.07
+2183,2025-12-13,Beauty,Small Business,West,886.07,256.64
+2184,2025-01-17,Home Decor,Small Business,North,846.86,256.04
+2185,2025-05-08,Home Decor,Consumer,North,1185.47,146.79
+2186,2025-12-30,Beauty,Small Business,South,308.94,57.31
+2187,2025-09-08,Apparel,Corporate,East,811.67,148.61
+2188,2025-06-28,Home Decor,Consumer,West,751.13,67.35
+2189,2025-07-01,Beauty,Corporate,South,1102.36,58.04
+2190,2025-06-01,Electronics,Consumer,North,229.82,47.14
+2191,2025-01-25,Home Decor,Small Business,North,914.57,116.03
+2192,2025-06-29,Electronics,Small Business,East,703.51,70.83
+2193,2025-07-17,Apparel,Small Business,West,365.87,-17.96
+2194,2025-12-10,Apparel,Consumer,East,595.6,214.05
+2195,2025-06-10,Apparel,Corporate,West,433.84,60.82
+2196,2025-06-26,Electronics,Corporate,West,716.21,153.3
+2197,2025-10-12,Electronics,Consumer,East,1072.35,367.97
+2198,2025-03-04,Home Decor,Consumer,South,704.7,111.97
+2199,2025-05-30,Apparel,Corporate,East,776.48,191.92
+2200,2025-06-03,Home Decor,Corporate,East,646.56,19.88
+2201,2025-06-05,Electronics,Corporate,North,108.84,-2.91
+2202,2025-02-18,Beauty,Corporate,North,317.79,94.31
+2203,2025-12-03,Electronics,Consumer,East,615.8,147.44
+2204,2025-03-25,Beauty,Consumer,East,406.77,62.59
+2205,2025-12-27,Electronics,Small Business,North,259.03,10.45
+2206,2025-06-26,Apparel,Corporate,West,629.75,149.07
+2207,2025-05-28,Electronics,Small Business,East,421.23,-8.71
+2208,2025-04-28,Beauty,Consumer,South,346.82,0.83
+2209,2025-12-08,Home Decor,Consumer,South,583.58,57.31
+2210,2025-03-04,Electronics,Small Business,South,203.28,18.71
+2211,2025-07-08,Home Decor,Corporate,East,1116.91,338.31
+2212,2025-12-26,Electronics,Corporate,West,1047.86,119.33
+2213,2025-02-18,Electronics,Corporate,West,863.76,66.69
+2214,2025-11-23,Beauty,Corporate,North,172.15,23.02
+2215,2025-09-14,Home Decor,Small Business,East,942.26,319.98
+2216,2025-08-12,Apparel,Small Business,West,979.15,83.87
+2217,2025-05-21,Apparel,Consumer,East,932.93,26.13
+2218,2025-08-03,Apparel,Corporate,North,181.06,8.77
+2219,2025-07-30,Electronics,Corporate,North,790.49,204.07
+2220,2025-11-14,Electronics,Corporate,North,1009.47,222.42
+2221,2025-02-01,Apparel,Small Business,South,713.96,218.58
+2222,2025-06-07,Beauty,Corporate,East,793.37,298.29
+2223,2025-10-12,Electronics,Small Business,North,577.12,167.65
+2224,2025-11-01,Electronics,Corporate,East,658.01,145.09
+2225,2025-10-13,Home Decor,Corporate,South,89.53,18.81
+2226,2025-05-24,Beauty,Consumer,South,784.81,28.04
+2227,2025-01-19,Electronics,Corporate,North,143.66,17.61
+2228,2025-01-18,Home Decor,Corporate,North,550.27,67.37
+2229,2025-09-14,Beauty,Consumer,West,386.55,8.16
+2230,2025-03-19,Electronics,Small Business,East,677.24,146.42
+2231,2025-06-24,Electronics,Small Business,North,203.43,29.51
+2232,2025-07-13,Apparel,Corporate,West,845.39,187.74
+2233,2025-04-23,Beauty,Small Business,East,964.26,206.87
+2234,2025-04-24,Electronics,Corporate,North,237.86,21.93
+2235,2025-08-10,Home Decor,Consumer,West,169.96,42.04
+2236,2025-06-15,Home Decor,Consumer,West,217.34,24.21
+2237,2025-11-15,Home Decor,Corporate,East,1058.7,174.8
+2238,2025-05-12,Apparel,Consumer,West,657.42,133.05
+2239,2025-09-21,Home Decor,Consumer,East,587.35,121.88
+2240,2025-02-24,Home Decor,Corporate,East,172.72,26.74
+2241,2025-12-25,Home Decor,Corporate,East,796.99,116.27
+2242,2025-05-11,Apparel,Consumer,South,1048.2,249.21
+2243,2025-10-15,Home Decor,Small Business,West,1002.41,70.0
+2244,2025-09-23,Beauty,Small Business,East,769.96,269.93
+2245,2025-06-11,Electronics,Corporate,North,136.57,-0.54
+2246,2025-03-28,Beauty,Corporate,South,179.26,14.58
+2247,2025-02-24,Beauty,Small Business,South,106.71,-12.59
+2248,2025-10-15,Electronics,Consumer,West,346.1,22.75
+2249,2025-06-27,Home Decor,Small Business,East,206.01,40.64
+2250,2025-12-15,Home Decor,Small Business,West,349.06,79.02
+2251,2025-01-08,Electronics,Small Business,South,492.82,111.03
+2252,2025-11-17,Home Decor,Small Business,East,1134.43,393.52
+2253,2025-11-09,Electronics,Corporate,North,751.93,144.26
+2254,2025-09-04,Electronics,Corporate,East,1010.22,203.64
+2255,2025-11-19,Beauty,Consumer,South,866.9,45.7
+2256,2025-09-12,Electronics,Consumer,North,179.38,56.01
+2257,2025-11-24,Beauty,Consumer,East,896.31,92.61
+2258,2025-02-23,Home Decor,Consumer,North,366.36,95.07
+2259,2025-09-06,Beauty,Small Business,North,784.97,248.08
+2260,2025-08-27,Apparel,Corporate,South,442.11,159.55
+2261,2025-08-17,Electronics,Corporate,North,1197.32,233.0
+2262,2025-03-08,Apparel,Consumer,West,353.08,68.52
+2263,2025-02-20,Electronics,Consumer,South,371.0,75.55
+2264,2025-04-07,Home Decor,Small Business,West,1120.27,83.12
+2265,2025-04-02,Beauty,Small Business,North,78.34,-6.71
+2266,2025-09-21,Electronics,Consumer,West,851.19,6.83
+2267,2025-10-18,Home Decor,Corporate,East,884.13,153.18
+2268,2025-04-06,Apparel,Corporate,North,1011.84,83.02
+2269,2025-03-29,Beauty,Corporate,East,1170.61,119.76
+2270,2025-03-19,Apparel,Consumer,West,1171.94,188.67
+2271,2025-10-15,Electronics,Corporate,East,125.07,5.8
+2272,2025-04-30,Apparel,Small Business,North,995.12,252.46
+2273,2025-10-29,Electronics,Small Business,East,793.26,46.9
+2274,2025-06-14,Apparel,Consumer,West,794.44,136.72
+2275,2025-07-01,Beauty,Small Business,West,197.6,19.02
+2276,2025-08-11,Apparel,Consumer,West,797.72,166.26
+2277,2025-11-07,Beauty,Corporate,North,1179.85,313.57
+2278,2025-01-07,Electronics,Corporate,West,1098.59,251.76
+2279,2025-11-26,Apparel,Corporate,North,555.0,168.09
+2280,2025-09-20,Beauty,Small Business,East,95.94,2.57
+2281,2025-06-10,Electronics,Consumer,West,466.64,109.87
+2282,2025-05-31,Beauty,Corporate,East,1000.35,157.29
+2283,2025-03-26,Electronics,Consumer,South,856.72,176.94
+2284,2025-05-27,Apparel,Corporate,East,578.25,136.9
+2285,2025-04-22,Beauty,Small Business,South,113.37,-17.12
+2286,2025-02-05,Apparel,Small Business,East,540.93,107.19
+2287,2025-10-12,Electronics,Consumer,North,589.38,118.93
+2288,2025-07-07,Apparel,Small Business,East,1117.84,151.46
+2289,2025-03-23,Home Decor,Small Business,North,787.25,29.46
+2290,2025-01-02,Beauty,Consumer,North,408.4,-8.95
+2291,2025-10-30,Home Decor,Corporate,West,654.12,243.59
+2292,2025-07-16,Home Decor,Small Business,North,125.96,16.54
+2293,2025-01-11,Apparel,Consumer,South,1168.45,65.04
+2294,2025-08-22,Home Decor,Small Business,West,464.07,44.13
+2295,2025-07-14,Apparel,Small Business,West,599.55,127.16
+2296,2025-04-29,Apparel,Small Business,East,458.58,130.56
+2297,2025-01-20,Beauty,Small Business,North,834.89,37.11
+2298,2025-09-18,Apparel,Consumer,North,811.57,81.77
+2299,2025-10-20,Home Decor,Consumer,South,872.62,282.61
+2300,2025-09-13,Electronics,Consumer,East,358.36,-1.85
+2301,2025-08-10,Electronics,Small Business,East,413.02,14.06
+2302,2025-08-14,Electronics,Small Business,West,194.04,31.77
+2303,2025-02-22,Electronics,Small Business,West,803.84,205.03
+2304,2025-12-21,Apparel,Consumer,West,95.77,-9.02
+2305,2025-12-08,Apparel,Small Business,South,737.33,33.75
+2306,2025-12-30,Home Decor,Corporate,South,1050.15,28.5
+2307,2025-10-07,Beauty,Small Business,West,1074.46,133.27
+2308,2025-03-22,Beauty,Corporate,East,566.39,171.05
+2309,2025-07-21,Beauty,Small Business,South,578.2,69.2
+2310,2025-06-07,Apparel,Consumer,East,138.51,20.94
+2311,2025-04-30,Home Decor,Small Business,East,821.38,259.51
+2312,2025-02-28,Home Decor,Corporate,North,994.45,142.09
+2313,2025-08-03,Electronics,Corporate,West,331.35,33.45
+2314,2025-05-08,Home Decor,Small Business,North,534.5,111.81
+2315,2025-08-12,Beauty,Corporate,West,1014.67,325.71
+2316,2025-07-28,Beauty,Corporate,West,1058.69,303.07
+2317,2025-04-25,Electronics,Consumer,East,329.66,19.19
+2318,2025-07-28,Home Decor,Small Business,West,683.16,199.01
+2319,2025-01-14,Beauty,Small Business,East,271.37,59.83
+2320,2025-01-09,Electronics,Small Business,East,167.16,11.65
+2321,2025-02-09,Home Decor,Corporate,West,1097.79,92.95
+2322,2025-08-25,Beauty,Small Business,East,993.58,210.26
+2323,2025-10-08,Home Decor,Small Business,East,924.04,288.21
+2324,2025-12-25,Electronics,Consumer,East,106.08,19.51
+2325,2025-07-20,Home Decor,Consumer,South,1020.29,192.91
+2326,2025-09-03,Beauty,Consumer,East,553.75,27.49
+2327,2025-10-05,Apparel,Corporate,South,443.75,22.27
+2328,2025-08-23,Electronics,Small Business,South,678.45,96.81
+2329,2025-01-04,Home Decor,Consumer,East,155.06,24.71
+2330,2025-06-03,Home Decor,Consumer,East,920.14,103.33
+2331,2025-01-29,Apparel,Consumer,South,719.8,141.02
+2332,2025-04-19,Apparel,Small Business,South,264.58,73.65
+2333,2025-04-08,Electronics,Small Business,East,266.47,7.99
+2334,2025-08-03,Beauty,Small Business,East,261.89,43.22
+2335,2025-10-20,Electronics,Corporate,West,115.55,-4.8
+2336,2025-03-16,Home Decor,Corporate,South,725.97,216.54
+2337,2025-11-22,Electronics,Consumer,South,1016.4,250.75
+2338,2025-05-26,Home Decor,Small Business,West,70.12,-10.4
+2339,2025-05-08,Home Decor,Consumer,South,106.36,-20.19
+2340,2025-12-07,Home Decor,Small Business,North,708.69,228.67
+2341,2025-02-11,Electronics,Small Business,South,992.42,74.42
+2342,2025-12-22,Apparel,Small Business,West,425.75,122.95
+2343,2025-02-10,Electronics,Corporate,North,452.06,51.25
+2344,2025-02-03,Apparel,Corporate,East,735.8,250.41
+2345,2025-01-17,Beauty,Small Business,West,365.34,87.87
+2346,2025-06-14,Home Decor,Consumer,West,80.6,3.29
+2347,2025-06-02,Home Decor,Small Business,East,895.51,108.88
+2348,2025-03-17,Home Decor,Small Business,West,769.5,121.87
+2349,2025-03-28,Electronics,Consumer,South,717.87,180.44
+2350,2025-04-27,Home Decor,Small Business,East,902.94,278.63
+2351,2025-12-28,Apparel,Consumer,West,826.52,50.76
+2352,2025-12-08,Apparel,Corporate,East,286.76,99.54
+2353,2025-01-27,Electronics,Corporate,East,455.35,135.45
+2354,2025-11-09,Beauty,Consumer,East,195.03,9.63
+2355,2025-10-14,Home Decor,Corporate,North,199.34,44.92
+2356,2025-05-14,Beauty,Corporate,West,827.63,164.67
+2357,2025-08-07,Apparel,Consumer,North,1037.39,209.37
+2358,2025-06-17,Apparel,Corporate,West,1157.14,177.41
+2359,2025-04-08,Electronics,Small Business,South,772.6,151.71
+2360,2025-09-25,Electronics,Small Business,South,261.72,58.26
+2361,2025-08-25,Beauty,Consumer,South,171.5,12.64
+2362,2025-11-05,Electronics,Corporate,West,984.78,264.33
+2363,2025-06-22,Beauty,Small Business,East,715.57,186.02
+2364,2025-07-09,Home Decor,Small Business,East,761.03,199.76
+2365,2025-05-02,Electronics,Corporate,North,948.68,36.75
+2366,2025-02-15,Electronics,Corporate,North,858.77,266.0
+2367,2025-03-05,Electronics,Small Business,South,1009.63,203.54
+2368,2025-05-10,Beauty,Small Business,North,114.65,3.65
+2369,2025-11-06,Home Decor,Consumer,West,909.65,81.92
+2370,2025-12-29,Home Decor,Consumer,West,1028.48,177.94
+2371,2025-07-12,Home Decor,Small Business,North,379.06,129.81
+2372,2025-11-03,Electronics,Consumer,North,786.51,118.59
+2373,2025-06-30,Home Decor,Small Business,North,411.29,117.78
+2374,2025-10-19,Electronics,Small Business,North,1151.67,93.61
+2375,2025-10-09,Beauty,Consumer,South,88.44,2.88
+2376,2025-01-29,Home Decor,Consumer,South,716.76,277.43
+2377,2025-05-29,Home Decor,Corporate,North,241.48,41.69
+2378,2025-09-24,Home Decor,Corporate,West,869.05,80.8
+2379,2025-10-23,Home Decor,Corporate,South,252.27,49.7
+2380,2025-01-11,Beauty,Small Business,West,320.69,41.79
+2381,2025-06-13,Home Decor,Consumer,East,618.53,79.18
+2382,2025-04-23,Electronics,Small Business,West,1102.06,347.19
+2383,2025-07-06,Apparel,Consumer,North,293.47,63.58
+2384,2025-10-22,Electronics,Small Business,East,215.88,11.18
+2385,2025-08-20,Electronics,Corporate,South,922.82,314.73
+2386,2025-08-15,Beauty,Corporate,South,625.71,145.27
+2387,2025-11-06,Apparel,Corporate,East,1098.55,196.66
+2388,2025-04-08,Beauty,Small Business,West,218.61,38.19
+2389,2025-02-24,Home Decor,Consumer,South,792.82,198.14
+2390,2025-04-21,Home Decor,Consumer,North,317.81,56.77
+2391,2025-06-01,Electronics,Corporate,East,230.27,17.8
+2392,2025-09-03,Electronics,Corporate,North,835.94,176.34
+2393,2025-03-10,Beauty,Corporate,East,732.74,81.28
+2394,2025-11-08,Home Decor,Corporate,South,918.05,281.1
+2395,2025-10-16,Beauty,Consumer,West,405.88,66.97
+2396,2025-09-07,Apparel,Small Business,East,565.17,6.04
+2397,2025-02-05,Electronics,Small Business,East,516.29,134.79
+2398,2025-08-27,Home Decor,Small Business,North,1181.7,421.18
+2399,2025-05-28,Apparel,Small Business,South,386.09,118.65
+2400,2025-08-15,Electronics,Corporate,North,389.04,23.3
+2401,2025-09-01,Beauty,Corporate,South,457.73,3.18
+2402,2025-12-03,Home Decor,Corporate,North,699.28,145.69
+2403,2025-12-31,Electronics,Small Business,East,340.17,18.55
+2404,2025-07-20,Apparel,Corporate,North,1102.58,402.43
+2405,2025-06-03,Beauty,Corporate,West,355.54,15.4
+2406,2025-03-14,Electronics,Consumer,South,1080.19,112.37
+2407,2025-07-20,Beauty,Consumer,South,169.0,7.34
+2408,2025-10-23,Electronics,Corporate,East,805.05,144.83
+2409,2025-01-17,Apparel,Consumer,South,1093.03,322.48
+2410,2025-05-09,Apparel,Consumer,West,244.06,10.88
+2411,2025-08-05,Home Decor,Corporate,North,1163.58,113.25
+2412,2025-03-02,Home Decor,Corporate,East,570.82,48.72
+2413,2025-04-14,Apparel,Corporate,West,1137.57,238.25
+2414,2025-02-11,Home Decor,Corporate,South,828.34,39.71
+2415,2025-01-25,Apparel,Small Business,South,396.82,62.53
+2416,2025-02-08,Electronics,Small Business,West,266.55,39.84
+2417,2025-10-18,Beauty,Corporate,North,399.3,85.27
+2418,2025-05-11,Apparel,Consumer,North,156.97,15.2
+2419,2025-08-17,Beauty,Corporate,East,215.45,54.78
+2420,2025-04-18,Electronics,Corporate,South,170.36,49.27
+2421,2025-06-21,Apparel,Consumer,West,536.39,35.08
+2422,2025-04-12,Apparel,Small Business,North,964.92,81.68
+2423,2025-12-20,Home Decor,Corporate,East,212.59,13.69
+2424,2025-01-12,Home Decor,Corporate,South,199.87,29.32
+2425,2025-10-02,Electronics,Small Business,South,789.94,272.03
+2426,2025-04-11,Apparel,Small Business,East,276.76,76.89
+2427,2025-02-13,Home Decor,Consumer,East,162.25,3.62
+2428,2025-11-01,Electronics,Small Business,North,241.88,74.5
+2429,2025-01-17,Apparel,Small Business,West,1112.29,206.22
+2430,2025-11-26,Home Decor,Small Business,South,994.69,44.17
+2431,2025-02-26,Electronics,Consumer,West,457.17,56.48
+2432,2025-11-07,Beauty,Small Business,South,804.19,40.57
+2433,2025-10-30,Beauty,Small Business,South,667.87,137.82
+2434,2025-01-12,Home Decor,Consumer,West,828.69,120.34
+2435,2025-11-14,Electronics,Small Business,East,835.07,131.02
+2436,2025-03-21,Apparel,Small Business,North,773.04,185.0
+2437,2025-08-04,Home Decor,Consumer,South,356.02,122.06
+2438,2025-12-05,Home Decor,Corporate,East,94.86,22.23
+2439,2025-09-21,Home Decor,Consumer,South,573.9,86.34
+2440,2025-05-29,Home Decor,Small Business,North,1074.62,331.96
+2441,2025-03-22,Apparel,Small Business,South,704.92,237.74
+2442,2025-08-03,Home Decor,Small Business,North,1007.25,70.99
+2443,2025-07-17,Apparel,Consumer,North,1190.37,278.44
+2444,2025-07-19,Beauty,Small Business,South,238.16,9.8
+2445,2025-01-25,Home Decor,Small Business,South,845.54,30.97
+2446,2025-03-30,Apparel,Consumer,North,825.44,226.94
+2447,2025-09-25,Beauty,Corporate,East,1176.95,409.06
+2448,2025-05-23,Home Decor,Corporate,West,1183.44,120.47
+2449,2025-02-28,Home Decor,Small Business,North,839.68,275.69
+2450,2025-12-31,Apparel,Consumer,South,330.16,84.64
+2451,2025-01-26,Apparel,Small Business,South,968.34,348.48
+2452,2025-02-16,Beauty,Consumer,East,173.08,12.15
+2453,2025-10-15,Home Decor,Consumer,West,947.8,338.58
+2454,2025-09-23,Beauty,Corporate,North,1096.73,130.03
+2455,2025-01-16,Electronics,Corporate,North,490.26,76.56
+2456,2025-07-18,Electronics,Consumer,West,775.23,40.94
+2457,2025-10-09,Apparel,Small Business,North,544.66,19.22
+2458,2025-03-27,Electronics,Corporate,West,553.43,156.71
+2459,2025-09-07,Electronics,Small Business,South,406.93,59.06
+2460,2025-09-27,Home Decor,Corporate,West,926.45,128.45
+2461,2025-12-01,Electronics,Corporate,North,1126.6,97.84
+2462,2025-04-27,Electronics,Small Business,West,1131.86,295.84
+2463,2025-01-07,Beauty,Corporate,East,251.0,-32.35
+2464,2025-05-17,Electronics,Corporate,South,1055.96,342.42
+2465,2025-06-25,Apparel,Small Business,South,898.05,29.61
+2466,2025-11-24,Apparel,Corporate,West,340.76,0.28
+2467,2025-11-11,Beauty,Corporate,North,127.38,17.23
+2468,2025-08-03,Electronics,Corporate,East,358.2,58.77
+2469,2025-03-23,Beauty,Small Business,South,1099.04,183.0
+2470,2025-08-11,Home Decor,Consumer,South,778.16,113.52
+2471,2025-04-13,Apparel,Small Business,North,879.21,327.42
+2472,2025-09-30,Apparel,Consumer,North,345.73,67.11
+2473,2025-01-14,Beauty,Corporate,East,877.3,30.49
+2474,2025-06-08,Home Decor,Consumer,West,82.34,-30.87
+2475,2025-06-01,Apparel,Small Business,North,481.62,165.26
+2476,2025-04-18,Home Decor,Small Business,West,770.77,71.18
+2477,2025-07-07,Apparel,Corporate,East,218.01,6.58
+2478,2025-10-28,Beauty,Consumer,West,996.45,275.67
+2479,2025-04-08,Electronics,Corporate,South,320.29,67.0
+2480,2025-05-11,Beauty,Corporate,West,800.12,192.56
+2481,2025-10-20,Electronics,Small Business,East,515.98,-7.42
+2482,2025-06-20,Electronics,Consumer,East,735.45,57.49
+2483,2025-07-02,Electronics,Consumer,East,173.57,13.56
+2484,2025-12-30,Home Decor,Consumer,West,69.45,-19.8
+2485,2025-02-08,Apparel,Consumer,South,1096.0,224.57
+2486,2025-01-15,Electronics,Corporate,North,360.07,61.88
+2487,2025-01-04,Electronics,Corporate,South,992.63,111.52
+2488,2025-12-15,Beauty,Small Business,West,1199.25,453.66
+2489,2025-07-29,Beauty,Corporate,West,293.15,67.69
+2490,2025-06-10,Beauty,Corporate,North,354.95,62.7
+2491,2025-01-16,Beauty,Small Business,West,812.29,59.9
+2492,2025-04-18,Apparel,Small Business,East,1160.27,94.08
+2493,2025-11-07,Electronics,Small Business,East,1103.19,209.6
+2494,2025-08-15,Home Decor,Corporate,East,628.31,44.89
+2495,2025-06-19,Apparel,Corporate,East,964.38,358.24
+2496,2025-02-03,Electronics,Small Business,East,206.11,14.89
+2497,2025-09-08,Apparel,Small Business,West,1174.05,233.67
+2498,2025-09-04,Electronics,Small Business,North,1159.01,199.33
+2499,2025-09-26,Home Decor,Corporate,North,238.29,41.41
+2500,2025-05-21,Home Decor,Corporate,East,394.34,-0.65
